@@ -13,7 +13,7 @@ request → you approve in Link → one-time card or token → agent pays
 
 You connect your Link account on the first request and approve every
 purchase yourself. Money moves only when the agent pays with the approved
-card or token.
+card or token. Agent spend is not available to every company yet.
 
 Company billing pays for Cofounder itself. To buy Cofounder credits, see
 [Pay Cofounder with MPP](/advanced/mpp-payments), which also covers using

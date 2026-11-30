@@ -10,6 +10,6 @@ LinkedIn, TikTok, and other platforms. Your agent researches what works,
 sets up campaigns, keeps spending under a daily limit you control, and
 reports how they perform.
 
-Any member can connect existing ad accounts and see accounts, campaigns, and
-results. Spending actions through the direct API or dashboard require a company
-admin.
+Any member can see accounts, campaigns, and results. Connecting existing ad
+accounts requires a company admin, as do spending actions through the direct
+API or dashboard.

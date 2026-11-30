@@ -52,7 +52,7 @@
       "source_url": "https://docs.cofounder.co/advanced/agent-spend",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/agent-spend.md",
-      "sha256": "01253a3a4032f02394fdba92b4b45b788308e3dfff507d76f6044913f54f27d0"
+      "sha256": "a3743f376508ccb64d2d0e2ba2eb965f9045956f208d40819a4f20278f632e6b"
     },
     {
       "title": "API Keys and Scripting",
@@ -185,7 +185,7 @@
       "source_url": "https://docs.cofounder.co/guide/ads",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/ads.md",
-      "sha256": "34bcc25266b2bbf34dcdec0a64d9da4324f38a5e0002f848fbfbebb39f71dc8f"
+      "sha256": "426525121a6a3f9c747d8282480cb34b002eacf4dc0f9413ed9e92f16f31abfd"
     },
     {
       "title": "Analytics Dashboard",
@@ -199,7 +199,7 @@
       "source_url": "https://docs.cofounder.co/guide/cards",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/cards.md",
-      "sha256": "1958ebabc58afdfd5017e3892b3de398f887d66ae3f2fc299e99ae1c1086d3a4"
+      "sha256": "d7118d4897b4b259fae5e18b9d836a48f621c6b23fb922a63f583d684c20a1d8"
     },
     {
       "title": "Communicate and Sell",
