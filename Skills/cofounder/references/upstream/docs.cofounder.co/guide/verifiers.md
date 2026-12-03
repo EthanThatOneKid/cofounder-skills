@@ -5,9 +5,6 @@ Fetched from: https://docs.cofounder.co/llms-full.txt
 
 **Description:** Create or improve social carousels, videos, copy, website designs and market strategy from context and optional content.
 
-Verifiers are not available to every company yet. Access is enabled selectively
-during rollout.
-
 Choose a verifier and provide the goals and references it should work from.
 The working agent creates or improves the deliverables and returns the finished
 output after rubric checks pass. Content uses independent JEV checks alongside agent inspection; the other

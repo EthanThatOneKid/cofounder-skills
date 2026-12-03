@@ -5,7 +5,7 @@ Fetched from: https://docs.cofounder.co/llms-full.txt
 
 **Description:** Issue single-use or recurring Stripe Link virtual cards, configure auto-approval budgets, and reveal checkout details.
 
-Issue Stripe Link virtual cards so your agent can pay external merchants at checkout or subscribe to online tools with a spend limit and expiration. Cards are not available to every company yet.
+Issue Stripe Link virtual cards so your agent can pay external merchants at checkout or subscribe to online tools with a spend limit and expiration.
 
 | MCP | CLI | API |
 | --- | --- | --- |

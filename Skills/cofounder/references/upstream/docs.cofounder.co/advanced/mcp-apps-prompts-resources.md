@@ -11,7 +11,7 @@ ChatGPT, Cursor) gets all of the following from the hosted server at `/mcp`:
 - Company app views: the company's Home, Inbox, CRM, roadmap, and domains as
   screens inside the chat.
 - Guides and company data to read: Cofounder's operating guides, plus the
-  company's billing, Library, outputs, and readiness.
+  company's billing, Library, and readiness.
 - Prompts: ready-made slash commands for common jobs, like onboarding a
   company or generating an image.
 - Events: notifications when a prospect import finishes, a watch finds

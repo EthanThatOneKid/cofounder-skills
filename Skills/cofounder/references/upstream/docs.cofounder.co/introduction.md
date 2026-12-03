@@ -7,8 +7,8 @@ Fetched from: https://docs.cofounder.co/llms-full.txt
 
 CofounderOS gives your AI agent the tools to run a company: code and
 deploys, databases, domains, email, phone, payments, the CRM, and ads. You
-make the decisions. Your agent does the work and asks before it spends money
-or sets anything up.
+make the big calls. Your agent does the work and asks before it spends money
+on ads or research studies, or charges or refunds customers.
 
 With Cofounder sandboxes, your agent can write and run code from ChatGPT on
 desktop, web, or mobile. On web and mobile, your agent uses a sandbox. On

@@ -4,7 +4,7 @@
     "site_map_url": "https://cofounder.co/llms.txt"
   },
   "output_dir": "Skills/cofounder/references/upstream",
-  "count": 85,
+  "count": 84,
   "failure_count": 2,
   "failures": [
     {
@@ -24,7 +24,7 @@
       "source_url": "https://docs.cofounder.co/introduction",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/introduction.md",
-      "sha256": "1eba99c69e19da721d3207751173edd93ab5726e154f789e8960cca5b3798bbb"
+      "sha256": "e58c09e80775def63dc9c1e8cb28e0b1f3f23e1a9ec0f7938b7e8e78871604e5"
     },
     {
       "title": "Migrating from the Web App",
@@ -48,11 +48,32 @@
       "sha256": "4db002760b68784a551727940b7429e418d880d263615812d6f5d51e535d82ae"
     },
     {
+      "title": "Import a Repo and Ship a Change",
+      "source_url": "https://docs.cofounder.co/cookbook/import-a-repo-and-ship",
+      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
+      "path": "docs.cofounder.co/cookbook/import-a-repo-and-ship.md",
+      "sha256": "58b9d2e148ed98aef08d766f0481efb0e8382313b5462f80f0e16cf2479cb281"
+    },
+    {
+      "title": "Cookbook",
+      "source_url": "https://docs.cofounder.co/cookbook",
+      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
+      "path": "docs.cofounder.co/cookbook.md",
+      "sha256": "8e79e8e628c744d8a5af30b43a2e69aefabd2f876beca84b6ee220a315b6cf2c"
+    },
+    {
+      "title": "Run a Company End to End",
+      "source_url": "https://docs.cofounder.co/cookbook/run-a-company-end-to-end",
+      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
+      "path": "docs.cofounder.co/cookbook/run-a-company-end-to-end.md",
+      "sha256": "8a74e3e9c5f18fc8a0b44542688cd50d79b6712777d49dbd8a76df4f68b5514b"
+    },
+    {
       "title": "Agent Spend",
       "source_url": "https://docs.cofounder.co/advanced/agent-spend",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/agent-spend.md",
-      "sha256": "a3743f376508ccb64d2d0e2ba2eb965f9045956f208d40819a4f20278f632e6b"
+      "sha256": "01253a3a4032f02394fdba92b4b45b788308e3dfff507d76f6044913f54f27d0"
     },
     {
       "title": "API Keys and Scripting",
@@ -73,7 +94,7 @@
       "source_url": "https://docs.cofounder.co/advanced/mcp-apps-prompts-resources",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/mcp-apps-prompts-resources.md",
-      "sha256": "289958933898ecaecc23e0554b3ee8752e2804b60c8a62b0ddcd980ac4e0bd59"
+      "sha256": "454c0809003a989857edbf4f40f5850779ec2e0dbbfbfb5c9a1efa8c0bc9c7f7"
     },
     {
       "title": "MCP Configuration",
@@ -102,27 +123,6 @@
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/secrets-and-env-files.md",
       "sha256": "e23e40eb5e0ec1ec997e5016dbca7e601d89dfcc0675c81f37206a55661876f1"
-    },
-    {
-      "title": "Import a Repo and Ship a Change",
-      "source_url": "https://docs.cofounder.co/cookbook/import-a-repo-and-ship",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/cookbook/import-a-repo-and-ship.md",
-      "sha256": "58b9d2e148ed98aef08d766f0481efb0e8382313b5462f80f0e16cf2479cb281"
-    },
-    {
-      "title": "Cookbook",
-      "source_url": "https://docs.cofounder.co/cookbook",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/cookbook.md",
-      "sha256": "8e79e8e628c744d8a5af30b43a2e69aefabd2f876beca84b6ee220a315b6cf2c"
-    },
-    {
-      "title": "Run a Company End to End",
-      "source_url": "https://docs.cofounder.co/cookbook/run-a-company-end-to-end",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/cookbook/run-a-company-end-to-end.md",
-      "sha256": "8a74e3e9c5f18fc8a0b44542688cd50d79b6712777d49dbd8a76df4f68b5514b"
     },
     {
       "title": "Apps",
@@ -157,7 +157,7 @@
       "source_url": "https://docs.cofounder.co/dashboard/settings",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/dashboard/settings.md",
-      "sha256": "d2db76ca34c4d81d6c2a4282a70f8436b47ea9db9473cdaeafde01e989fb95dc"
+      "sha256": "f106c5836ec6e3a5fede5b489eed829efe35867ba282e01ed9adf709ce4694ba"
     },
     {
       "title": "Connect an Agent",
@@ -199,7 +199,7 @@
       "source_url": "https://docs.cofounder.co/guide/cards",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/cards.md",
-      "sha256": "213cb0888d8d3e5d552ebb0ca02cc7face79177d35978ee5feb802044de6060f"
+      "sha256": "703c6996b1e02f6fc65c80ee74a3f23e2c24cc684d0897c203f698a927e4bdc0"
     },
     {
       "title": "Communicate and Sell",
@@ -339,14 +339,7 @@
       "source_url": "https://docs.cofounder.co/guide/verifiers",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/verifiers.md",
-      "sha256": "96f55e031fc46da0dadcb4a4b637e34f3b18f69b5a02fb0419250baee39ef974"
-    },
-    {
-      "title": "Wallet",
-      "source_url": "https://docs.cofounder.co/guide/wallet",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/guide/wallet.md",
-      "sha256": "ab0bcb419c50de8ba5a087c85ee12667b23d48c507356791e2e8e19a4438e8cc"
+      "sha256": "2cbcdb24621ce4f9fd0951318cb2e50bb3023fa454731bbbfdcc0b1a17c9f2a3"
     },
     {
       "title": "Watch It Run",
