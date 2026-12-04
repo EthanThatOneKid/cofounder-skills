@@ -10,8 +10,11 @@ sends from them. Once the company has its own domain, your agent can also
 email your CRM contacts in bulk and send email from your app. The first
 inbox on your own domain is free, and each one after it is $2 a month.
 
-Any company member can read mail and drafts. Sending, replying, drafting,
-labeling, and attaching files need an admin.
+Any company member can read mail and drafts and upload attachments. In the
+company's support inbox, every member can also send, reply, draft, and
+label. When it isn't the default inbox, pass `--resource` with the
+`inbox_resource_id` from `support settings get`. In other inboxes, sending,
+replying, drafting, and labeling need an admin.
 
 Business-policy checks are rolling out and are not enabled for every company yet.
 Where enabled, a saved prohibited business or

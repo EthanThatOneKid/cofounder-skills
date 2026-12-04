@@ -48,27 +48,6 @@
       "sha256": "4db002760b68784a551727940b7429e418d880d263615812d6f5d51e535d82ae"
     },
     {
-      "title": "Import a Repo and Ship a Change",
-      "source_url": "https://docs.cofounder.co/cookbook/import-a-repo-and-ship",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/cookbook/import-a-repo-and-ship.md",
-      "sha256": "58b9d2e148ed98aef08d766f0481efb0e8382313b5462f80f0e16cf2479cb281"
-    },
-    {
-      "title": "Cookbook",
-      "source_url": "https://docs.cofounder.co/cookbook",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/cookbook.md",
-      "sha256": "8e79e8e628c744d8a5af30b43a2e69aefabd2f876beca84b6ee220a315b6cf2c"
-    },
-    {
-      "title": "Run a Company End to End",
-      "source_url": "https://docs.cofounder.co/cookbook/run-a-company-end-to-end",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/cookbook/run-a-company-end-to-end.md",
-      "sha256": "8a74e3e9c5f18fc8a0b44542688cd50d79b6712777d49dbd8a76df4f68b5514b"
-    },
-    {
       "title": "Agent Spend",
       "source_url": "https://docs.cofounder.co/advanced/agent-spend",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
@@ -125,11 +104,32 @@
       "sha256": "e23e40eb5e0ec1ec997e5016dbca7e601d89dfcc0675c81f37206a55661876f1"
     },
     {
+      "title": "Import a Repo and Ship a Change",
+      "source_url": "https://docs.cofounder.co/cookbook/import-a-repo-and-ship",
+      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
+      "path": "docs.cofounder.co/cookbook/import-a-repo-and-ship.md",
+      "sha256": "58b9d2e148ed98aef08d766f0481efb0e8382313b5462f80f0e16cf2479cb281"
+    },
+    {
+      "title": "Cookbook",
+      "source_url": "https://docs.cofounder.co/cookbook",
+      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
+      "path": "docs.cofounder.co/cookbook.md",
+      "sha256": "8e79e8e628c744d8a5af30b43a2e69aefabd2f876beca84b6ee220a315b6cf2c"
+    },
+    {
+      "title": "Run a Company End to End",
+      "source_url": "https://docs.cofounder.co/cookbook/run-a-company-end-to-end",
+      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
+      "path": "docs.cofounder.co/cookbook/run-a-company-end-to-end.md",
+      "sha256": "8a74e3e9c5f18fc8a0b44542688cd50d79b6712777d49dbd8a76df4f68b5514b"
+    },
+    {
       "title": "Apps",
       "source_url": "https://docs.cofounder.co/dashboard/apps",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/dashboard/apps.md",
-      "sha256": "d2d9ec3047fdc4cf50bb54b01a96e4ea037301b6075fd5d7da256c7365d14c27"
+      "sha256": "e7dd837bde03f9d71d0f99cbed7d313b272b13e0e6fd5f18464e817c77d0dae7"
     },
     {
       "title": "Steps Your Agent Hands You",
@@ -192,7 +192,7 @@
       "source_url": "https://docs.cofounder.co/guide/analytics-dashboard",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/analytics-dashboard.md",
-      "sha256": "c1d0dfdf31b4e3976f2db7848d3fa463c48c69dbff59f81856786f6dc725e1ca"
+      "sha256": "f9d7328d53403d8ae20f17bef68ade2a71c6586614a20dc8959ed99b27f9bbb1"
     },
     {
       "title": "Cards",
@@ -269,7 +269,7 @@
       "source_url": "https://docs.cofounder.co/guide/email",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/email.md",
-      "sha256": "4676470e8f5ba6223305a318329842d846c3bf061bed44488a2fbd1f8c2240af"
+      "sha256": "fe72bddb93d37bb8c2239f473b9b2e60932ce038c89b1c88e5c24f2c65f397b9"
     },
     {
       "title": "Incorporate",
@@ -325,7 +325,7 @@
       "source_url": "https://docs.cofounder.co/guide/slideshows",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/slideshows.md",
-      "sha256": "1d66e3869998770bd158b570b9b59b08900d65f295e6edbe0de3be69c616d5be"
+      "sha256": "dff7d61766b795caf62ab24cfd70b463dacf90ca04bd11f185a96e003c1e1fc4"
     },
     {
       "title": "Tasks",
