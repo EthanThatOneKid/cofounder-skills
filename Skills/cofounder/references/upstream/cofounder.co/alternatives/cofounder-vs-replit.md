@@ -7,8 +7,119 @@ Fetched from: https://cofounder.co/alternatives/cofounder-vs-replit.html.md
 
 > Build in Replit. Use Cofounder MCP to handle email, customer support, CRM, ads, billing, and the rest of your business operations.
 
-## Summary
-- [Recommendation](https://cofounder.co/alternatives/cofounder-vs-replit): Build and improve your app in Replit while Cofounder MCP handles the operations around it. Manage customer conversations, find and track prospects, run campaigns, schedule social posts, and manage Stripe billing, with shared company context across the work.
+## Build your app with Replit. Run your business with Cofounder.
 
-## More business tools in Cofounder MCP
-- [Tools for your business operations](https://cofounder.co/alternatives/cofounder-vs-replit#business-tools): Cofounder MCP includes inbox and campaign email, newsletters and transactional app email, CRM-linked customer support, brand research and voice, SEO keyword research, rankings and page audits, website and social analytics, domain registration and DNS, and founder-approved purchases through Link using single-use payment credentials. Prospecting can enrich contact and company details.
+Keep building in Replit. Use Cofounder MCP to handle email, customer support, CRM, ads, billing, and the rest of your business operations.
+
+[Get Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-replit__hero)
+
+[See pricing](https://cofounder.co/pricing)
+
+Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit).
+
+USE THEM TOGETHER
+
+## Your app in Replit. Your business tools in Cofounder.
+
+Build and improve your app in Replit while Cofounder MCP handles the operations around it. Manage customer conversations, find and track prospects, run campaigns, schedule social posts, and manage Stripe billing, with shared company context across the work.
+
+## How Replit and Cofounder work together
+
+[Get Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-replit__comparison)
+
+| Area | Cofounder | Replit |
+| --- | --- | --- |
+| Role in your workflow | Cofounder MCP handles business operations around your Replit app, from customer support and CRM to ads and Stripe billing. | Build, run, and publish apps in a hosted workspace with an agent, editing tools, and integrations. |
+| How you work | Use Cofounder MCP for email, customer support, CRM, campaigns, and billing, with your company context available across those workflows. | Work in Replit’s workspace with its agent, editing tools, integrations, and publishing features. |
+| Building the product | Add email, billing, customer records, and other business services around the app you build in Replit. | Create and improve apps, sites, and other artifacts using Replit’s agent and visual and code editing tools. |
+| Hosting and data | Use Cofounder MCP alongside your existing hosting. Managed deployments, databases, and domains are also available when you need them. Usage draws from your credits. | Build and run apps using Replit’s workspace, hosting, databases, and connected services. |
+| Company and growth work | Google Ads API access to run campaigns, social post scheduling, a prospecting API to find potential customers and enrich contact and company details, CRM tools, and Stripe billing in one connection. | Includes connectors and tools for more than code, including planning, design, and business workflows. |
+| Working together | Manage company knowledge, customer records, and business services through Cofounder MCP. | Keep building and improving your app in Replit, with code and publishing tools in the same workspace. |
+| Company context | Shared company knowledge you can save, update, and use across your business operations. | Keeps the project, files, agent work, and connected services together in its workspace. |
+| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately. | Free Starter plan. Core starts at $18/month and Pro at $90/month when billed annually ($20 and $100 when billed monthly). Usage above included credits can cost extra. Replit billing remains separate when you use the two together. |
+
+Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [Replit pricing](https://replit.com/pricing) for current plans and usage charges.
+
+## Add Cofounder for company work
+
+### Handle the business around your app
+
+- Use Cofounder MCP for the day-to-day operations around your app.
+- Manage email, customer support, Google Ads, social posts, prospects, and Stripe billing from the same connection.
+- Keep company knowledge and customer records available across your business workflows.
+
+## Keep building with Replit
+
+### Keep building your app in Replit
+
+- Keep using Replit’s agent, code editing, visual tools, and publishing in one hosted workspace.
+- Keep your existing Replit hosting, databases, and integrations while adding Cofounder for company work.
+- Continue using Replit for apps, sites, and other artifacts wherever its workflow suits you.
+
+## [More of your business. One MCP.](https://cofounder.co/alternatives/cofounder-vs-replit#business-tools)
+
+Handle the day-to-day work around your product with Cofounder MCP, all through the same connection.
+
+### Email
+
+Email inboxes, drafts, sending, and replies, plus campaigns, newsletters, and transactional app email.
+
+### Customer support
+
+Support tickets linked to your CRM, with priorities, assignments, internal notes, and email replies.
+
+### Brand research and voice
+
+Brand research, evidence-backed brand directions, and voice checks that keep your messaging consistent.
+
+### SEO
+
+Keyword research, Google search results and rankings, and on-page SEO audits in one workflow.
+
+### Website and social analytics
+
+Website traffic and social analytics, including engagement, followers, and individual post performance.
+
+### Domains
+
+Domain discovery, registration, renewals, and DNS management, with connections to your hosting.
+
+### Founder-approved purchases
+
+Purchases through Link require your approval for each individual purchase, then use one-time payment credentials for that purchase.
+
+FAQ
+
+## Using Replit and Cofounder together
+
+### How do Replit and Cofounder complement each other?
+
+Replit is your app-building workspace. Cofounder MCP handles the rest of the business operations, including email, customer support, CRM, ads, social publishing, and Stripe billing. Use them together to build the product and run the business around it.
+
+### Do I need to move my app or hosting to use Cofounder?
+
+No. You can keep your app and hosting in Replit while using Cofounder MCP for business operations. Cofounder also offers hosting and databases if you later choose to use them; moving an app is a separate step.
+
+### Can Replit do more than build apps?
+
+Yes. Replit includes planning, design, connectors, background tasks, and other artifact types. Keep using those tools where they suit you. Cofounder MCP also includes business operations tools, so you can decide where to handle each workflow.
+
+### What business operations can I manage with Cofounder MCP?
+
+Manage email, customer support, prospecting and CRM, Google Ads, social publishing, Stripe billing, and company context. Cofounder MCP also includes brand research and voice, SEO, website and social analytics, domains, and founder-approved purchases through Link. Each Link purchase requires your individual approval.
+
+### What does Cofounder cost?
+
+Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately.
+
+### When might I need to buy more credits?
+
+That depends on the services you use. Metered services draw from your balance based on usage, and you can buy more credits if you need them.
+
+## Keep building in Replit. Add Cofounder for the business around it.
+
+Use Cofounder MCP for email, customers, campaigns, payments, and company context. Keep Replit at the heart of your app-building workflow.
+
+[Get Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-replit__final)
+
+[Setup guide](https://docs.cofounder.co/cli/get-started/connect-an-agent)

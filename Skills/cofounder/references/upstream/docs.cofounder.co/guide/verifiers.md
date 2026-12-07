@@ -7,7 +7,7 @@ Fetched from: https://docs.cofounder.co/llms-full.txt
 
 Choose a verifier and provide the goals and references it should work from.
 The working agent creates or improves the deliverables and returns the finished
-output after rubric checks pass. Content uses independent JEV checks alongside agent inspection; the other
+output after rubric checks pass. Content uses independent automated checks alongside agent inspection; the other
 verifiers use agent evaluation. Website runs also include an
 implementation handoff for the agent with access to the customer repository and
 services.
