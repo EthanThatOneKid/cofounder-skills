@@ -36,7 +36,7 @@ Build and improve your app in Bolt while Cofounder MCP handles the operations ar
 | Company and growth work | Google Ads API access to run campaigns, social post scheduling, a prospecting API to find potential customers and enrich contact and company details, CRM tools, and Stripe billing in one connection. | Bolt centers its workflow on building and operating apps, with integrations such as Stripe and external tools through MCP. |
 | Working together | Manage company knowledge, customer records, and business services through Cofounder MCP. | Keep building and improving your app in Bolt, with code, previews, and publishing tools in the same workspace. |
 | Company context | Shared company knowledge you can save, update, and use across your business operations. | The project, code, and connected tools supply context for Bolt’s app-building workflow. |
-| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately. | Free plan, Pro at $25/month, and Teams at $30/member/month on monthly billing. Token and hosting allowances vary by plan. Bolt billing remains separate when you use the two together. |
+| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan, Pro at $25/month, and Teams at $30/member/month on monthly billing. Token and hosting allowances vary by plan. Bolt billing remains separate when you use the two together. |
 
 Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [Bolt pricing](https://bolt.new/pricing) for current plans and usage charges.
 
@@ -56,7 +56,7 @@ Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [Bolt
 - Keep your existing Bolt Cloud hosting and database services while adding Cofounder for company work.
 - Continue extending Bolt’s building workflow with its integrations and external MCP tools.
 
-## [More of your business. One MCP.](https://cofounder.co/alternatives/cofounder-vs-bolt#business-tools)
+## [More of your business. One place.](https://cofounder.co/alternatives/cofounder-vs-bolt#business-tools)
 
 Handle the day-to-day work around your product with Cofounder MCP, all through the same connection.
 
@@ -110,7 +110,7 @@ Manage email, customer support, prospecting and CRM, Google Ads, social publishi
 
 ### What does Cofounder cost?
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately.
+Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
 ### When might I need to buy more credits?
 

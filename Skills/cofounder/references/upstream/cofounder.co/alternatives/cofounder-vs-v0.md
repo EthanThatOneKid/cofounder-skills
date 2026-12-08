@@ -36,7 +36,7 @@ Build and improve your app in v0 while Cofounder MCP handles the operations arou
 | Working together | Manage company knowledge, customer records, and business services through Cofounder MCP while continuing to build your app in v0. | Keep v0’s design, code, GitHub, and Vercel deployment workflow. Supported databases, external APIs, and MCP integrations can extend it. |
 | Company and growth work | Google Ads API access to run campaigns, social post scheduling, a prospecting API to find potential customers and enrich contact and company details, CRM tools, and Stripe billing in one connection. | v0 focuses on building, refining, and shipping apps; connected services and MCP tools can extend that workflow. |
 | Company context | Shared company knowledge you can save, update, and use across your business operations. | Project code, design, and connected tools supply context for v0’s app-building workflow. |
-| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately. | Free plan, Premium at $20/month, Plus at $30/user/month, and Business at $100/user/month. Included credits and usage charges vary by plan. See official pricing for usage and current terms. v0 billing remains separate when you use the two together. |
+| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan, Premium at $20/month, Plus at $30/user/month, and Business at $100/user/month. Included credits and usage charges vary by plan. See official pricing for usage and current terms. v0 billing remains separate when you use the two together. |
 
 Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [v0 pricing](https://v0.app/docs/pricing) for current plans and usage charges.
 
@@ -56,7 +56,7 @@ Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [v0 p
 - Keep GitHub integration and deployment through Vercel as part of the same workflow.
 - Continue using supported databases, external APIs, and MCP integrations where they fit your app.
 
-## [More of your business. One MCP.](https://cofounder.co/alternatives/cofounder-vs-v0#business-tools)
+## [More of your business. One place.](https://cofounder.co/alternatives/cofounder-vs-v0#business-tools)
 
 Handle the day-to-day work around your product with Cofounder MCP, all through the same connection.
 
@@ -110,7 +110,7 @@ Manage email, customer support, prospecting and CRM, Google Ads, social publishi
 
 ### What does Cofounder cost?
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately.
+Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
 ### When might I need to buy more credits?
 

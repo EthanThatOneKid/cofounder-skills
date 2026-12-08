@@ -5,11 +5,11 @@ Fetched from: https://cofounder.co/alternatives/cofounder-vs-ai-sdr.html.md
 
 # Cofounder and AI SDR Tools: Prospecting and Your Business Stack
 
-> Compare Cofounder with Regie.ai and AiSDR: prospecting, lead enrichment, CRM, email, customer support, and your business stack through one MCP.
+> Compare Cofounder with Regie.ai and AiSDR: prospecting, lead enrichment, CRM, email, customer support, and the rest of your business stack.
 
 ## Cofounder and AI SDR tools
 
-Cofounder connects your chosen agent to a prospecting API, CRM, and the services behind your business through one MCP. Regie.ai and AiSDR offer dedicated outbound workflows. Choose the tools that fit your sales process and the company behind it.
+Cofounder gives its own agents, or the agent you already use, a prospecting API, CRM, and the services behind your business. Regie.ai and AiSDR offer dedicated outbound workflows. Choose the tools that fit your sales process and the company behind it.
 
 [Try Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-ai-sdr__hero)
 
@@ -21,17 +21,17 @@ Quick recommendation
 
 ## Find potential customers. Connect your entire business stack.
 
-Cofounder connects your agent to a prospecting API to find potential customers and CRM tools to keep track of them. Hosting, databases, ads, Stripe billing, and more come together in the same MCP, with company context that keeps your agent up to date. Regie.ai and AiSDR package their own campaign execution and follow-up workflows.
+Cofounder connects your agent to a prospecting API to find potential customers and CRM tools to keep track of them. Hosting, databases, ads, Stripe billing, and more come together in the same stack, with company context that keeps your agent up to date. Regie.ai and AiSDR package their own campaign execution and follow-up workflows.
 
 ## Company tools and dedicated outbound workflows
 
 | Area | Cofounder | AI SDR tools |
 | --- | --- | --- |
-| Best fit | Founders who want their chosen agent to find potential customers and manage their business stack through one MCP. | Sales teams looking for a dedicated prospecting and outreach workflow, including campaign management and sales-specific integrations. |
-| How you work | Keep working in Claude Code, Codex, or another compatible agent. Cofounder bundles business services into one MCP connection. CLI and API access are also available. | RegieGO provides research, enrichment, messaging, dialing, and CRM workflows. AiSDR's Ami builds and runs email and LinkedIn campaigns. |
+| Best fit | Founders who want Cofounder's agents or the agent they already use to find potential customers and manage their business stack. | Sales teams looking for a dedicated prospecting and outreach workflow, including campaign management and sales-specific integrations. |
+| How you work | Work with Cofounder's agents on web and iOS, or keep working in Claude Code, Codex, or another compatible agent through one MCP connection. CLI and API access are also available. | RegieGO provides research, enrichment, messaging, dialing, and CRM workflows. AiSDR's Ami builds and runs email and LinkedIn campaigns. |
 | Outbound work | A prospecting API connection helps your agent find potential customers and enrich contact and company details. CRM tools keep track of those prospects and customer records. | Dedicated campaign tooling for targeting, outreach, replies, and follow-up. Compare each vendor's channels and integrations with the way your team sells. |
-| Beyond the pipeline | Hosting, databases, Google Ads, social publishing, and Stripe billing are available through the same MCP. Shared company context keeps your agent up to date on the business. | The focus is sales execution. Evaluate the surrounding product infrastructure and business services separately. |
-| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately. | RegieGO: Free, Pro $49/month, Team $150/seat/month with two seats minimum, and custom Enterprise. AiSDR: $1.50 per person prospected on pay-as-you-go; managed service starts at $2,500/month. |
+| Beyond the pipeline | Hosting, databases, Google Ads, social publishing, and Stripe billing are part of the same stack. Shared company context keeps your agent up to date on the business. | The focus is sales execution. Evaluate the surrounding product infrastructure and business services separately. |
+| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | RegieGO: Free, Pro $49/month, Team $150/seat/month with two seats minimum, and custom Enterprise. AiSDR: $1.50 per person prospected on pay-as-you-go; managed service starts at $2,500/month. |
 | Using both | Use Cofounder's tools for the company work your agent handles. Keep the CRM and campaign ownership clear if you add a specialist. | Add a dedicated outbound product when its campaign workflow, channels, or sales-team controls fit your needs. Check the connections required for your stack. |
 
 Current plans: [RegieGO](https://regie.ai/pricing) and [AiSDR](https://aisdr.com/pricing-for-llms/).
@@ -42,7 +42,7 @@ Current plans: [RegieGO](https://regie.ai/pricing) and [AiSDR](https://aisdr.com
 
 - You want your agent to handle prospecting and CRM alongside product and company operations.
 - You need hosting, databases, Stripe billing, and company knowledge alongside prospecting tools.
-- You prefer building the workflow with the agent you already use and paying for services from one credit balance.
+- You prefer building the workflow with Cofounder's agents or the agent you already use, and paying for services from one credit balance.
 
 ## Add an AI SDR if
 
@@ -52,9 +52,9 @@ Current plans: [RegieGO](https://regie.ai/pricing) and [AiSDR](https://aisdr.com
 - Your sales team needs particular channels, dialing features, CRM connections, or team controls.
 - You are choosing based on campaign quality and cost per contacted prospect for your audience.
 
-## [More of your business. One MCP.](https://cofounder.co/alternatives/cofounder-vs-ai-sdr#business-tools)
+## [More of your business. One place.](https://cofounder.co/alternatives/cofounder-vs-ai-sdr#business-tools)
 
-Give your agent the tools to run the day-to-day work around your product, all through the same connection.
+The tools to run the day-to-day work around your product, for Cofounder's agents or the agent you connect.
 
 ### Email
 
@@ -88,7 +88,7 @@ Purchases through Link require your approval for each individual purchase, then 
 
 ### Can Cofounder help with outbound sales?
 
-Yes. Cofounder connects your agent to a prospecting API to find potential customers and contact details, plus CRM tools to manage those relationships. Hosting, databases, Stripe billing, and company context are available through the same MCP. A dedicated AI SDR offers its own campaign workflow; compare the specific channels and controls you need.
+Yes. Cofounder gives its agents, or the agent you connect, a prospecting API to find potential customers and contact details, plus CRM tools to manage those relationships. Hosting, databases, Stripe billing, and company context are part of the same stack. A dedicated AI SDR offers its own campaign workflow; compare the specific channels and controls you need.
 
 ### Can I use Cofounder with an AI SDR?
 
@@ -100,11 +100,11 @@ RegieGO combines prospect research, enrichment, messaging, dialing, and CRM work
 
 ### How does pricing work if I use both?
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately.
+Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
-### Does Cofounder include my AI agent?
+### Does Cofounder include an AI agent?
 
-You bring the agent you want to use, such as Claude Code or Codex. Cofounder provides company tools and managed resources through MCP, with CLI and API access too. Your agent provider's subscription and usage charges remain separate.
+Yes. Cofounder's own agents run your company from the web and iOS apps, and their usage is included in your plan's monthly usage. You can also work from Claude Code, Codex, or another agent you already use through MCP, with CLI and API access too. If you do, that provider's subscription and usage charges remain separate.
 
 ### When might I need to buy more credits?
 
@@ -116,7 +116,7 @@ Yes. Prospecting tools find potential customers and enrich contact and company d
 
 ## Give your agent the tools to turn research into company work.
 
-Connect your agent to Cofounder for prospecting, CRM, and your business stack through one MCP.
+Use Cofounder for prospecting, CRM, and your business stack with its agents or the agent you already use.
 
 [Get started](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-ai-sdr__final)
 

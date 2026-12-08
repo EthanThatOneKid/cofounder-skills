@@ -1,15 +1,15 @@
-# Cofounder vs Locus: Your Agent or an AI Business Builder
+# Cofounder vs Locus: Business Stack or AI Business Builder
 
 Source: https://cofounder.co/alternatives/cofounder-vs-locus.html.md
 Fetched from: https://cofounder.co/alternatives/cofounder-vs-locus.html.md
 
-# Cofounder vs Locus: Your Agent or an AI Business Builder
+# Cofounder vs Locus: Business Stack or AI Business Builder
 
-> Compare Cofounder’s bundled MCP with Locus’s AI business builder: hosting, prospecting, Stripe billing, email, customer support, SEO, and domains.
+> Compare Cofounder’s agents and business stack with Locus’s AI business builder: hosting, prospecting, Stripe billing, email, customer support, SEO, and domains.
 
 ## Cofounder vs Locus
 
-Cofounder bundles hosting, databases, prospecting, ads, Stripe billing, and company context into one MCP for your agent. Locus provides an integrated agent and workflow for launching an internet business.
+Cofounder bundles hosting, databases, prospecting, ads, Stripe billing, and company context for its own agents and, through MCP, for the agent you already use. Locus provides an integrated agent and workflow for launching an internet business.
 
 [Try Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-locus__hero)
 
@@ -21,7 +21,7 @@ Quick recommendation
 
 ## One connection. Your entire business stack.
 
-Both support websites and business operations. The main choice is how you want to work. Cofounder brings hosting, databases, prospecting, social publishing, ads, billing, and more together through one MCP, without a separate integration for each service. Locus brings the agent and business-building workflow together in its own interface.
+Both support websites and business operations. The main choice is how you want to work. Cofounder brings hosting, databases, prospecting, social publishing, ads, billing, and more together for its agents or yours, without a separate integration for each service. Locus brings the agent and business-building workflow together in its own interface.
 
 ## Where Cofounder and Locus differ
 
@@ -29,22 +29,22 @@ Both support websites and business operations. The main choice is how you want t
 
 | Area | Cofounder | Locus |
 | --- | --- | --- |
-| Best fit | Founders who want their preferred agent to use hosting, databases, marketing, and billing through one MCP. | Founders who want a guided business-building workflow inside Locus. |
-| Where you work | Stay in Claude Code, Codex, Cursor, or another compatible agent. One Cofounder MCP connection adds your business tools; CLI and API access are available too. | Work in Locus’s integrated business interface. |
-| Who does the work | Your agent plans and executes work using company tools and context from Cofounder. | Locus provides an agent that builds the website and operates connected business tools. |
+| Best fit | Founders who want Cofounder’s agents, or the agent they already use, to run hosting, databases, marketing, and billing. | Founders who want a guided business-building workflow inside Locus. |
+| Where you work | Work with Cofounder’s agents in its web and iOS apps, or stay in Claude Code, Codex, Cursor, or another compatible agent through MCP. CLI and API access are available too. | Work in Locus’s integrated business interface. |
+| Who does the work | Cofounder’s agents, or the agent you connect, plan and execute work using company tools and context from Cofounder. | Locus provides an agent that builds the website and operates connected business tools. |
 | Code and websites | Hosting, database management, and deployment tools are bundled in one connection. Use existing GitHub or local code, or start from a managed starter. | Locus can create and maintain a business website with a custom domain as part of its guided workflow. |
 | Company work | Your agent can run campaigns through the Google Ads API, schedule social posts, find potential customers through a prospecting API, enrich contact and company details in your CRM, and handle Stripe billing. | Locus describes prospect research, outreach, ads, CRM, follow-up, and Stripe payments alongside the website. |
 | Control | Set the scope and permissions in your agent, review its work, and authorize consequential actions. Tool-specific requirements also apply. | Locus describes founder approval for customer-facing messages, ads, prices, and charges. |
 | Company knowledge | Shared company knowledge that your agent can read and update keeps it up to date on your business. | Locus keeps business context in its integrated workflow. |
-| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately. | Check the current subscription and fee schedule. Locus’s public pages differ on some prices and revenue-related terms; confirm the complete cost before subscribing. |
+| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Check the current subscription and fee schedule. Locus’s public pages differ on some prices and revenue-related terms; confirm the complete cost before subscribing. |
 
 Check [Locus’s current fee schedule](https://locusfounder.com/fees) before choosing a plan.
 
 ## Choose Cofounder if
 
-### You want your business stack bundled for your preferred agent.
+### You want your business stack run by Cofounder’s agents or your preferred agent.
 
-- You want one MCP connection to your business stack in the agent you already use.
+- You want Cofounder’s agents to run your business stack, or to reach it from the agent you already use through MCP.
 - You want hosting, databases, and Stripe billing for an existing product or a new app.
 - You want Google Ads, social publishing, prospecting, CRM, and company context alongside your product infrastructure.
 
@@ -56,9 +56,9 @@ Check [Locus’s current fee schedule](https://locusfounder.com/fees) before cho
 - You want Locus to supply the agent and its business-building workflow.
 - Its connected channels, approval model, and current subscription and fees suit your business.
 
-## [More of your business. One MCP.](https://cofounder.co/alternatives/cofounder-vs-locus#business-tools)
+## [More of your business. One place.](https://cofounder.co/alternatives/cofounder-vs-locus#business-tools)
 
-Give your agent the tools to run the day-to-day work around your product, all through the same connection.
+The tools to run the day-to-day work around your product, for Cofounder's agents or the agent you connect.
 
 ### Email
 
@@ -92,15 +92,15 @@ Purchases through Link require your approval for each individual purchase, then 
 
 ### Is Cofounder a Locus alternative?
 
-Both offer ways to build and operate a business. Cofounder bundles business services into one MCP for your chosen agent. Locus provides an integrated agent and business-building interface.
+Both offer ways to build and operate a business. Cofounder’s agents run company work with bundled business services, which are also available through MCP to the agent you already use. Locus provides an integrated agent and business-building interface.
 
 ### How do the costs compare?
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately. Locus publishes a subscription plus additional service and payment fees. Its public pages are inconsistent about some pricing terms, so confirm the current fee schedule and checkout before buying.
+Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Locus publishes a subscription plus additional service and payment fees. Its public pages are inconsistent about some pricing terms, so confirm the current fee schedule and checkout before buying.
 
 ### Does Locus do more than generate a website?
 
-Yes. Its published scope includes prospect research, outreach, ads, CRM, follow-up, and payments. The useful distinction is how you work: your chosen agent using Cofounder, or Locus’s integrated workflow.
+Yes. Its published scope includes prospect research, outreach, ads, CRM, follow-up, and payments. The useful distinction is how you work: Cofounder’s agents, or an agent you already use, working with its business stack, or Locus’s integrated workflow.
 
 ### Can I bring an existing app to Cofounder?
 
@@ -124,7 +124,7 @@ Yes. Your agent can find, register, and renew domains, manage DNS, and connect a
 
 ## Choose the operating model that fits how you are building.
 
-Connect Cofounder when you want your preferred agent to access your business stack through one MCP, with company context that stays up to date.
+Choose Cofounder when you want its agents, or your preferred agent, to run your business stack with company context that stays up to date.
 
 [Get started](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-locus__final)
 

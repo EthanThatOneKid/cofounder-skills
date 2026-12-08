@@ -19,7 +19,7 @@
       "source_url": "https://docs.cofounder.co/introduction",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/introduction.md",
-      "sha256": "e58c09e80775def63dc9c1e8cb28e0b1f3f23e1a9ec0f7938b7e8e78871604e5"
+      "sha256": "505cdb871980470ac041b23734fb371e4e5f78f0e4c4f5cf62316a01861c578a"
     },
     {
       "title": "Migrating from the Web App",
@@ -54,7 +54,7 @@
       "source_url": "https://docs.cofounder.co/advanced/cli-basics",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/cli-basics.md",
-      "sha256": "4463ac4a9b93d758591dbed16a38a40c39f4de1b3ef04668ed1f16ceab9670e0"
+      "sha256": "e6d3c39e1782ffb9e4cb1296b66789d32bfc2e7501c2d45e2ce54cabb8b8b3ce"
     },
     {
       "title": "MCP Beyond Tools",
@@ -152,7 +152,7 @@
       "source_url": "https://docs.cofounder.co/get-started/connect-an-agent",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/get-started/connect-an-agent.md",
-      "sha256": "9b7112d679b939cc31eb43e23305d62704ddeccf2e86c676bcb29e5da7d087a0"
+      "sha256": "d2d0e51a9247c3940125b327dbf1fd52d1410309b681495bd6ec70a6cacc33b3"
     },
     {
       "title": "How Your Agent Works",
@@ -313,7 +313,7 @@
       "source_url": "https://docs.cofounder.co/guide/slideshows",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/slideshows.md",
-      "sha256": "dff7d61766b795caf62ab24cfd70b463dacf90ca04bd11f185a96e003c1e1fc4"
+      "sha256": "a84202ec817d4b48fbd4f272e5823aff142aab30de91d658bb7739c8187b9a57"
     },
     {
       "title": "Tasks",
@@ -362,7 +362,7 @@
       "source_url": "https://cofounder.co/pricing.html.md",
       "fetched_from": "https://cofounder.co/pricing.html.md",
       "path": "cofounder.co/pricing.md",
-      "sha256": "1b07f014321d7bfe8ea5cdfb0626a21450758528203cdc04fbcc542bdc4bd947"
+      "sha256": "fcbf3a1c98855b38c1c036d176aaa29581c68b32ea06fb46f79e938a5e5ba19e"
     },
     {
       "title": "Cofounder for College Students",
@@ -418,105 +418,105 @@
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-polsia.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-polsia.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-polsia.md",
-      "sha256": "25aacd30f1a8b074b687021b6443ab7912892ac71621b99b41589fa5a71b3838"
+      "sha256": "793fa72cada9b899fe574f8708c2e573416854e52070f53080e80f5359601ccc"
     },
     {
       "title": "Cofounder vs NanoCorp: Run a Business From Your AI Assistant",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-nanocorp.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-nanocorp.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-nanocorp.md",
-      "sha256": "8e7e3cc86bf3b070d18d3686fbcba4392a50b6ab76d7d064bc98e3c9f0e82dcc"
+      "sha256": "c289c9352050be768173b785a50bf0d1234a875f4117c088e38f0e9dadba8354"
     },
     {
       "title": "Lovable + Cofounder: Build your app. Run your business.",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-lovable.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-lovable.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-lovable.md",
-      "sha256": "ddb509179566b3e4df0428ec125a04c99a8b0bb638ff6efb18d29f8c5076ee94"
+      "sha256": "c9e2f8e83ce141baa3fece59dd4afdfe8982b16ffed68b206f1e10a98a6e9054"
     },
     {
       "title": "Replit + Cofounder: Build your app. Run your business.",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-replit.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-replit.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-replit.md",
-      "sha256": "6b85a7503c756f02b1d18f1992a5e88d9bdb9cb4625018ddbfe4e3471c0c2fb1"
+      "sha256": "5a4a89b61b55d401e6dbe959a113cae30c233c9360fdcd18b505aa23b580c6aa"
     },
     {
       "title": "FlutterFlow + Cofounder: Build your app. Run your business.",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-flutterflow.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-flutterflow.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-flutterflow.md",
-      "sha256": "e12e80491cd12ce2ae6d61c20b351a3b33fd9ccc57c86729ffe0e47ebdcdcd71"
+      "sha256": "8bc1c77117f296ea8a4b50f4710a6c474ab54853fd833ee5ee4ab53db8394619"
     },
     {
       "title": "Bolt + Cofounder: Build your app. Run your business.",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-bolt.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-bolt.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-bolt.md",
-      "sha256": "933207309e00e724bdcc5208850ec150ae1e1063db6765cf9573ff4169900a96"
+      "sha256": "00aacd12faa4198953ccf5bf49496e278e4145ce60ead49be682707c9f53323a"
     },
     {
       "title": "v0 + Cofounder: Build your app. Run your business.",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-v0.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-v0.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-v0.md",
-      "sha256": "ba9fcce75eabae76749cd76e3a23cb9f35c38d837ef135b3ebd2dfe263ab5c05"
+      "sha256": "c2d85d7ee36e9fe3a3c52d4a7101c76430ef22ffef8e711fda3e178fb4dfb5dd"
     },
     {
       "title": "Give Claude Code superpowers with Cofounder",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-claude-code.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-claude-code.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-claude-code.md",
-      "sha256": "c41d5fb12e16354ca34e854324145dd76b4fee325f978c2785dd03d15a07a996"
+      "sha256": "951b4b72aa041864a2eb6d83774916b564c04d23b0b651b8cfad7be9621786ca"
     },
     {
       "title": "Give Cursor superpowers with Cofounder",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-cursor.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-cursor.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-cursor.md",
-      "sha256": "7cba034576d6e3b786015a73e96b0f867e0bb8384b1ddea0329fc8993ad3681a"
+      "sha256": "19d1d3499a0ebbcb860b3a108513e7856d078c316e51931ddc62cfbce61c10e5"
     },
     {
       "title": "Give Codex superpowers with Cofounder",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-codex.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-codex.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-codex.md",
-      "sha256": "74699d09f9086764dc8cb037d4874a8ee089ca298b0f085b7381652b6f860b0b"
+      "sha256": "dc4dd627dd7727a599d11d70495425c85e86511a587175b7c3531027c630b834"
     },
     {
       "title": "Cofounder and AI SDR Tools: Prospecting and Your Business Stack",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-ai-sdr.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-ai-sdr.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-ai-sdr.md",
-      "sha256": "03253af7b99d3563927a5ae9d262617aa5904a79ce2116c8fea88732eac3bb20"
+      "sha256": "baaa5916575272f567c83863803831adee0b28d4e34fbe6cfd540a41f3049f0a"
     },
     {
-      "title": "Cofounder vs AI CMO Tools: Marketing Through One MCP",
+      "title": "Cofounder vs AI CMO Tools: Marketing and Your Business Stack",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-ai-cmo.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-ai-cmo.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-ai-cmo.md",
-      "sha256": "4d2aee4828fbd4f7776a491b4a2ba60c0586eee3742de18597e88de880881d1a"
+      "sha256": "82a78f6c58ca8f3b427ab435a884bc8a42d1dc0f44a8cddebe74777253a575d6"
     },
     {
       "title": "Base44 + Cofounder: Build your app. Run your business.",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-base44.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-base44.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-base44.md",
-      "sha256": "a6e6abea284fc4c72f471e6288032ce21729a9a042b0cc75d758ec568e8617a2"
+      "sha256": "602b91ccd8ed1f85ef33a2a5f89729df5c16e3df46de1ce68b3f8b34d5970aa1"
     },
     {
-      "title": "Cofounder vs Locus: Your Agent or an AI Business Builder",
+      "title": "Cofounder vs Locus: Business Stack or AI Business Builder",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-locus.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-locus.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-locus.md",
-      "sha256": "e84d0bb9aa9ceae877bc794cad5146496fb2c5b0ce4b8278ce6d6d5ec702c7f1"
+      "sha256": "ed579670503d72c8a619251c70145f6e08bdd61bcd5253c5001c9eb9dc1da33a"
     },
     {
       "title": "Cofounder vs Na\u00efve: Business Stack and Agent Infrastructure",
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-naive.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-naive.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-naive.md",
-      "sha256": "b9b14de8beb2b396818fcae2f3605167442437dbf7c9e8e196107df323660efd"
+      "sha256": "61490af352ced96fadafcfecf9232301762ca4762cd5f271c689a92ef7514456"
     },
     {
       "title": "How to start a company \u2014 Cofounder",

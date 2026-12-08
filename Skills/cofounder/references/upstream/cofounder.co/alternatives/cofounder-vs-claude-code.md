@@ -61,7 +61,7 @@ WHAT COFOUNDER ADDS TO YOUR BILL
 
 ## Company plans and usage
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately.
+Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
 Your Anthropic plan and model usage remain separate.
 
@@ -73,7 +73,7 @@ FAQ
 
 ### Is Cofounder a competitor to Claude Code?
 
-No. Cofounder is an MCP that bundles business services for Claude Code. You keep working with Claude Code as your agent; Cofounder supplies the tools, company context, and managed infrastructure it can use.
+No. Cofounder’s MCP bundles business services for Claude Code. You keep working with Claude Code as your agent; Cofounder supplies the tools, company context, and managed infrastructure it can use. Cofounder also has its own agents in its web and iOS apps.
 
 ### What does MCP mean here?
 
@@ -89,7 +89,7 @@ Yes. Claude Code can work with your existing codebase and other connected servic
 
 ### How much does Cofounder add to my Claude Code costs?
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Your AI agent is billed separately.
+Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
 ### When might I need to buy more credits?
 

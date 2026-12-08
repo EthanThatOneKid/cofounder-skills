@@ -5,7 +5,7 @@ Fetched from: https://cofounder.co/pricing.html.md
 
 # Pricing
 
-> Cofounder company plans start at $20/month: Starter is $20/month and Scale is $200/month, each with monthly agent and hosting usage. Top up as needed; your AI agent subscription is separate.
+> Cofounder company plans start at $20/month: Starter is $20/month and Scale is $200/month, each with monthly agent and hosting usage. Cofounder’s agents are included; top up as needed.
 
 ## Starter
 
@@ -43,9 +43,9 @@ Starter is $20 per month per company with $12 in monthly usage credit. Scale is 
 
 Monthly plan credit is spent first on eligible usage and expires when a new month starts. Top-ups carry over and stay in your balance.
 
-### Is my AI agent subscription included?
+### Do I need my own AI agent subscription?
 
-No. Cofounder connects to the agent you choose, including Claude Code and Codex, through MCP. CLI and API access are also available. Any subscription or model usage charges from your agent provider are separate from Cofounder.
+No. Cofounder's own agents run your company from the web and iOS apps, and their usage is included in your plan's monthly usage. Cofounder is also available through MCP, CLI, and API, so you can work from Claude, ChatGPT, Cursor, Codex, or another agent you already use. If you do, that provider's subscription and model charges stay separate from Cofounder.
 
 ### What can I spend credits on?
 
@@ -53,8 +53,8 @@ Credits cover metered Cofounder services such as research, data enrichment, emai
 
 ### Does hosting have an ongoing cost?
 
-Yes. Managed infrastructure can continue to use credits while it is provisioned, even when your agent is idle. Hosting, database, storage, and other service costs depend on your setup and usage.
+Yes. Managed infrastructure can continue to use credits while it is provisioned, even when no agent is working. Hosting, database, storage, and other service costs depend on your setup and usage.
 
 ### Can I use Cofounder with an existing codebase?
 
-Yes. You can bring an existing GitHub repository, local code, or a new project. Your chosen agent works with your code and uses Cofounder's tools to set up and operate connected company services.
+Yes. You can bring an existing GitHub repository, local code, or a new project. Cofounder's agents, or an agent you connect, work with your code and use Cofounder's tools to set up and operate connected company services.
