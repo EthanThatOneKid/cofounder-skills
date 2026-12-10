@@ -15,7 +15,7 @@ Keep building in Base44. Use Cofounder MCP to handle email, customer support, CR
 
 [See pricing](https://cofounder.co/pricing)
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit).
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage.
 
 USE THEM TOGETHER
 
@@ -36,7 +36,7 @@ Build and improve your app in Base44 while Cofounder MCP handles the operations 
 | Company and growth work | Google Ads API access to run campaigns, social post scheduling, a prospecting API to find potential customers and enrich contact and company details, CRM tools, and Stripe billing in one connection. | Includes SEO, social content, and analytics for the app, plus Superagents for work such as lead follow-up and reports. |
 | Working together | Manage company knowledge, customer records, and business services through Cofounder MCP. | Keep building your app in Base44 and using its Superagents wherever they fit your workflow. |
 | Company context | Shared company knowledge you can save, update, and use across your business operations. | The app, its data, and connected tools supply context within Base44’s integrated experience. |
-| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan; paid plans at $16 / $40 / $80 / $160 per month, billed annually, for Starter / Builder / Pro / Elite. Message and integration allowances vary by plan. Base44 billing remains separate when you use the two together. |
+| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan; paid plans at $16 / $40 / $80 / $160 per month, billed annually, for Starter / Builder / Pro / Elite. Message and integration allowances vary by plan. Base44 billing remains separate when you use the two together. |
 
 Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [Base44 pricing](https://base44.com/pricing) for current plans and usage charges.
 
@@ -110,7 +110,7 @@ Manage email, customer support, prospecting and CRM, Google Ads, social publishi
 
 ### What does Cofounder cost?
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
 ### When might I need to buy more credits?
 

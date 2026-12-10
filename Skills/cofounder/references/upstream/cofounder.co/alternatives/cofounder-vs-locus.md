@@ -15,7 +15,7 @@ Cofounder bundles hosting, databases, prospecting, ads, Stripe billing, and comp
 
 [See pricing](https://cofounder.co/pricing)
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit).
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage.
 
 Quick recommendation
 
@@ -36,7 +36,7 @@ Both support websites and business operations. The main choice is how you want t
 | Company work | Your agent can run campaigns through the Google Ads API, schedule social posts, find potential customers through a prospecting API, enrich contact and company details in your CRM, and handle Stripe billing. | Locus describes prospect research, outreach, ads, CRM, follow-up, and Stripe payments alongside the website. |
 | Control | Set the scope and permissions in your agent, review its work, and authorize consequential actions. Tool-specific requirements also apply. | Locus describes founder approval for customer-facing messages, ads, prices, and charges. |
 | Company knowledge | Shared company knowledge that your agent can read and update keeps it up to date on your business. | Locus keeps business context in its integrated workflow. |
-| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Check the current subscription and fee schedule. Locus’s public pages differ on some prices and revenue-related terms; confirm the complete cost before subscribing. |
+| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Check the current subscription and fee schedule. Locus’s public pages differ on some prices and revenue-related terms; confirm the complete cost before subscribing. |
 
 Check [Locus’s current fee schedule](https://locusfounder.com/fees) before choosing a plan.
 
@@ -96,7 +96,7 @@ Both offer ways to build and operate a business. Cofounder’s agents run compan
 
 ### How do the costs compare?
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Locus publishes a subscription plus additional service and payment fees. Its public pages are inconsistent about some pricing terms, so confirm the current fee schedule and checkout before buying.
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Locus publishes a subscription plus additional service and payment fees. Its public pages are inconsistent about some pricing terms, so confirm the current fee schedule and checkout before buying.
 
 ### Does Locus do more than generate a website?
 

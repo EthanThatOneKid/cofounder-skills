@@ -53,7 +53,7 @@ Compare what you can do from chat, who does the work, and how each product charg
 | Starting point | Start with a new project or bring existing code. Managed setup can connect a repository, hosting, and a database. | Start a company or bring an existing code folder through a connected assistant. |
 | Ongoing work | Ask your agent to deploy changes, manage contacts, publish social posts, or work with billing and ads where those tools are connected. | Use your assistant to answer NanoCorp’s agents, review goals, and check sales, or follow work in NanoCorp’s activity timeline. |
 | Founder control | Set what your agent can do. Review and approval requirements depend on the action and the connected tool. | Review and approve goals from the connected assistant, as documented in NanoCorp’s November 27 release. |
-| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | NanoCorp lists Founder from $30 per month for 30 credits. Its withdrawal guide lists a 3% fee on withdrawals. |
+| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | NanoCorp lists Founder from $30 per month for 30 credits. Its withdrawal guide lists a 3% fee on withdrawals. |
 
 Sources checked December 6, 2026: [NanoCorp’s assistant release](https://www.nanocorp.so/whats-new/v4-1-0), [NanoCorp plans and credits](https://docs.nanocorp.so/plans-and-credits), [NanoCorp withdrawal fees](https://docs.nanocorp.so/withdrawals), and [Cofounder pricing](https://cofounder.co/pricing).
 
@@ -121,7 +121,7 @@ Yes. Cofounder can start from an existing GitHub repository or local code. NanoC
 
 ### How should I compare costs?
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. NanoCorp lists Founder from $30 per month for 30 credits, and a 3% fee on withdrawals. Compare the cost of the work you expect to do, rather than credits one for one.
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. NanoCorp lists Founder from $30 per month for 30 credits, and a 3% fee on withdrawals. Compare the cost of the work you expect to do, rather than credits one for one.
 
 ## Give your agent the tools to run your company.
 

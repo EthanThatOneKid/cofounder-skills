@@ -13,3 +13,16 @@ reports how they perform.
 Any member can see accounts, campaigns, and results. Connecting existing ad
 accounts requires a company admin, as do spending actions through the direct
 API or dashboard.
+
+Cofounder records campaign pauses, resumes, budget changes, creates, ad copy
+edits, and keyword changes in a change ledger. List recent changes and revert
+one if it should not have happened. The list shows Cofounder writes only, not
+edits made in Ads Manager:
+
+```sh
+cofounder ads changes list
+cofounder ads changes rollback --change-id <change_id> --reason "Budget was raised by mistake"
+```
+
+Rolling back is admin only. It re-runs the stored reversal through the normal
+write path, so spend limits still apply.

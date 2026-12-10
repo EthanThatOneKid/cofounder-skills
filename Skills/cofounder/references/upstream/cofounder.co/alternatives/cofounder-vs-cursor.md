@@ -15,7 +15,7 @@ Cofounder is the only MCP that you'll need to run your business. By Connecting C
 
 [Connection guide](https://docs.cofounder.co/cli/get-started/connect-an-agent)
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit).
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage.
 
 ## One connection. Your entire business stack.
 
@@ -61,7 +61,7 @@ WHAT COFOUNDER ADDS TO YOUR BILL
 
 ## Company plans and usage
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
 Your Cursor subscription and model usage remain separate.
 
@@ -89,7 +89,7 @@ Yes. Cursor can work with your existing codebase and other connected services. C
 
 ### How much does Cofounder add to my Cursor costs?
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
 ### When might I need to buy more credits?
 

@@ -15,7 +15,7 @@ Cofounder gives its own agents, or the agent you already use, a prospecting API,
 
 [See pricing](https://cofounder.co/pricing)
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit).
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage.
 
 Quick recommendation
 
@@ -31,7 +31,7 @@ Cofounder connects your agent to a prospecting API to find potential customers a
 | How you work | Work with Cofounder's agents on web and iOS, or keep working in Claude Code, Codex, or another compatible agent through one MCP connection. CLI and API access are also available. | RegieGO provides research, enrichment, messaging, dialing, and CRM workflows. AiSDR's Ami builds and runs email and LinkedIn campaigns. |
 | Outbound work | A prospecting API connection helps your agent find potential customers and enrich contact and company details. CRM tools keep track of those prospects and customer records. | Dedicated campaign tooling for targeting, outreach, replies, and follow-up. Compare each vendor's channels and integrations with the way your team sells. |
 | Beyond the pipeline | Hosting, databases, Google Ads, social publishing, and Stripe billing are part of the same stack. Shared company context keeps your agent up to date on the business. | The focus is sales execution. Evaluate the surrounding product infrastructure and business services separately. |
-| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | RegieGO: Free, Pro $49/month, Team $150/seat/month with two seats minimum, and custom Enterprise. AiSDR: $1.50 per person prospected on pay-as-you-go; managed service starts at $2,500/month. |
+| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | RegieGO: Free, Pro $49/month, Team $150/seat/month with two seats minimum, and custom Enterprise. AiSDR: $1.50 per person prospected on pay-as-you-go; managed service starts at $2,500/month. |
 | Using both | Use Cofounder's tools for the company work your agent handles. Keep the CRM and campaign ownership clear if you add a specialist. | Add a dedicated outbound product when its campaign workflow, channels, or sales-team controls fit your needs. Check the connections required for your stack. |
 
 Current plans: [RegieGO](https://regie.ai/pricing) and [AiSDR](https://aisdr.com/pricing-for-llms/).
@@ -100,7 +100,7 @@ RegieGO combines prospect research, enrichment, messaging, dialing, and CRM work
 
 ### How does pricing work if I use both?
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
 ### Does Cofounder include an AI agent?
 

@@ -15,7 +15,7 @@ Cofounder bundles Google Ads, social publishing, prospecting, CRM, and your busi
 
 [See pricing](https://cofounder.co/pricing)
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit).
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage.
 
 Quick recommendation
 
@@ -31,7 +31,7 @@ Cofounder brings Google Ads, social publishing, prospecting, and CRM together wi
 | How you work | Work with Cofounder’s agents on web and iOS, or keep working in Claude Code, Codex, or another compatible agent through one MCP connection. CLI and API access are also available. | Okara and Copy.ai provide their own workflows and interfaces. Pancake also connects to external agents through MCP. |
 | Marketing work | Run campaigns entirely through Cofounder’s Google Ads API connection, schedule social posts, and find potential customers through a prospecting API with contact and company enrichment for your CRM. | Okara covers search visibility, content, and technical SEO fixes. Copy.ai spans sales, marketing, and operations. Pancake focuses on finding customers and running outreach. |
 | Work beyond marketing | Hosting, database management, deployments, and Stripe billing are bundled alongside your marketing tools. | Evaluate each vendor's specific workflows and integrations against your needs. A marketing label alone does not describe the full product. |
-| Pricing | Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Monthly billing: Okara Lite $129 or Pro $249; Copy.ai Chat $29, with broader workflow plans priced separately; Pancake self-serve starts at $99/workspace. Allowances and billing units differ. |
+| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Monthly billing: Okara Lite $129 or Pro $249; Copy.ai Chat $29, with broader workflow plans priced separately; Pancake self-serve starts at $99/workspace. Allowances and billing units differ. |
 | Context and control | Shared company knowledge that your agent can read and update keeps it up to date on your business. Decide what to publish or spend in the agent you use. | Review each product's campaign controls. Pancake includes a GTM Brain and lead approvals; Okara includes reviewable technical fixes. |
 
 Current plans: [Okara](https://okara.ai/pricing), [Copy.ai](https://www.copy.ai/prices), and [Pancake](https://pancake.ai/pricing).
@@ -100,7 +100,7 @@ Copy.ai offers workflows across sales, marketing, and operations. Its Chat plan 
 
 ### How does Cofounder pricing work?
 
-Starter is $20/month ($12 in monthly usage credit); Scale is $200/month ($120 in monthly usage credit). Prices are per company. Unused monthly plan credit expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
 ### Can I keep my existing product and marketing tools?
 

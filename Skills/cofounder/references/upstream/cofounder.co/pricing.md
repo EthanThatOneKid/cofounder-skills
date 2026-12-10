@@ -9,7 +9,7 @@ Fetched from: https://cofounder.co/pricing.html.md
 
 ## Starter
 
-$20/month per company with $12 in monthly usage credit.
+$20/month per company with monthly agent and hosting usage.
 
 Launch your first offer. Publish a site or app, collect leads, and see what’s working.
 
@@ -22,7 +22,7 @@ Launch your first offer. Publish a site or app, collect leads, and see what’s 
 
 ## Scale
 
-$200/month per company with $120 in monthly usage credit.
+$200/month per company with monthly agent and hosting usage.
 
 Grow your customer base while Cofounder runs the day-to-day business.
 
@@ -37,11 +37,11 @@ Grow your customer base while Cofounder runs the day-to-day business.
 
 ### What do the plans include?
 
-Starter is $20 per month per company with $12 in monthly usage credit. Scale is $200 per month per company with $120 in monthly usage credit. Both include agent and hosting usage and Cofounder-managed Google Ads. Scale includes 10× the usage, higher limits, and a Cofounder-managed customer support system. On Scale, Cofounder sets up and runs Google, Meta, and TikTok ads and sets up and manages social accounts for the company. Add balance only if you want extra usage or ads.
+Starter is $20 per month per company. Scale is $200 per month per company. Both include monthly agent and hosting usage and Cofounder-managed Google Ads. Scale includes 10× the usage, higher limits, and a Cofounder-managed customer support system. On Scale, Cofounder sets up and runs Google, Meta, and TikTok ads and sets up and manages social accounts for the company. Add balance only if you want extra usage or ads.
 
 ### Do unused credits roll over?
 
-Monthly plan credit is spent first on eligible usage and expires when a new month starts. Top-ups carry over and stay in your balance.
+Monthly plan credit is spent first on eligible usage and expires at renewal. Top-ups carry over and stay in your balance.
 
 ### Do I need my own AI agent subscription?
 
