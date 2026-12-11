@@ -11,33 +11,33 @@ Fetched from: https://cofounder.co/pricing.html.md
 
 $20/month per company with monthly agent and hosting usage.
 
-Launch your first offer. Publish a site or app, collect leads, and see what’s working.
+Launch and validate your first offer. Build your site, track leads, and test Google Search.
 
 - Build and deploy your website
-- Cofounder-managed analytics
-- Connect one social account for Cofounder to manage
-- Cofounder sets up and runs Google Ads for you
-- Run Meta ads and manage existing TikTok campaigns from your own accounts
+- Managed website and product analytics
+- Managed Google Search ads
+- Connect 1 social account
+- 2 email inboxes on your own domain
 - 1 custom domain
 
 ## Scale
 
 $200/month per company with monthly agent and hosting usage.
 
-Grow your customer base while Cofounder runs the day-to-day business.
+Cofounder runs customer acquisition, branded content, and support autonomously.
 
-- Everything in Starter, plus higher limits
-- 10× monthly agent and hosting usage
-- Cofounder sets up and runs Google, Meta, and TikTok ads for the company
-- Cofounder sets up and manages social accounts for the company
-- Cofounder-managed customer support system
-- Fully autonomous company
+- Everything in Starter, with 10× monthly agent and hosting usage
+- Cofounder sets up and runs Meta and TikTok ads for you
+- Cofounder-managed TikTok account (where available) & carousels, plus connect up to 3 social accounts
+- Autonomous customer support inbox and replies
+- 10 email inboxes on your own domain, then $2/month each
+- Up to 10 custom domains and 50 background watches
 
 ## Frequently asked questions
 
 ### What do the plans include?
 
-Starter is $20 per month per company. Scale is $200 per month per company. Both include monthly agent and hosting usage and Cofounder-managed Google Ads. Scale includes 10× the usage, higher limits, and a Cofounder-managed customer support system. On Scale, Cofounder sets up and runs Google, Meta, and TikTok ads and sets up and manages social accounts for the company. Add balance only if you want extra usage or ads.
+Starter is $20 per month per company. Scale is $200 per month per company. Both include monthly agent and hosting usage and managed Google Search ads. Scale adds 10× the usage, higher limits, autonomous customer support, and managed Meta and TikTok ads. Add balance only if you want extra usage or ads.
 
 ### Do unused credits roll over?
 

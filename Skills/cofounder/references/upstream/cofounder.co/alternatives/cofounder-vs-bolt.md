@@ -5,11 +5,11 @@ Fetched from: https://cofounder.co/alternatives/cofounder-vs-bolt.html.md
 
 # Bolt + Cofounder: Build your app. Run your business.
 
-> Build in Bolt. Use Cofounder MCP to handle email, customer support, CRM, ads, billing, and the rest of your business operations.
+> Keep building in Bolt. Use Cofounder’s agents to reach potential customers, follow up on replies, and track signups and sales.
 
 ## Build your app with Bolt. Run your business with Cofounder.
 
-Keep building in Bolt. Use Cofounder MCP to handle email, customer support, CRM, ads, billing, and the rest of your business operations.
+Keep building in Bolt. Give Cofounder a goal, like finding your first paying customers. It can run ads, publish social posts, reach out to prospects, and track replies, signups, and sales.
 
 [Get Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-bolt__hero)
 
@@ -19,9 +19,9 @@ Starter is $20/month and Scale is $200/month, both with monthly agent and hostin
 
 USE THEM TOGETHER
 
-## Your app in Bolt. Your business tools in Cofounder.
+## Your app in Bolt. Find customers with Cofounder.
 
-Build and improve your app in Bolt while Cofounder MCP handles the operations around it. Manage customer conversations, find and track prospects, run campaigns, schedule social posts, and manage Stripe billing, with shared company context across the work.
+Tell Cofounder who you want to reach and what counts as success. It can find prospects, run campaigns within your budget, and follow up on interested replies. Check what brought in signups or sales before deciding where to focus next.
 
 ## How Bolt and Cofounder work together
 
@@ -29,11 +29,11 @@ Build and improve your app in Bolt while Cofounder MCP handles the operations ar
 
 | Area | Cofounder | Bolt |
 | --- | --- | --- |
-| Role in your workflow | Cofounder MCP handles business operations around your Bolt app, from customer support and CRM to ads and Stripe billing. | Build and publish an app from prompts in a browser workspace. |
-| How you work | Use Cofounder MCP for email, customer support, CRM, campaigns, and billing, with your company context available across those workflows. | Work with Bolt’s agent in its editor, preview the app, make visual or code changes, and publish. |
+| Role in your workflow | Give Cofounder a goal for your Bolt app. Its agents can find prospects, run campaigns, and follow up with customers. | Build and publish an app from prompts in a browser workspace. |
+| How you work | Set your goal in Cofounder on web or iOS and review the results. You can also connect an agent you already use through MCP. | Work with Bolt’s agent in its editor, preview the app, make visual or code changes, and publish. |
 | Building the product | Add email, billing, customer records, and other business services around the app you build in Bolt. | Generate and iterate on an app, with code editing, previews, GitHub integration, and deployment tools. |
 | Hosting and data | Use Cofounder MCP alongside your existing hosting. Managed deployments, databases, and domains are also available when you need them. Usage draws from your credits. | Bolt Cloud provides hosting, domains, and databases; integrations include Supabase and Netlify. |
-| Company and growth work | Google Ads API access to run campaigns, social post scheduling, a prospecting API to find potential customers and enrich contact and company details, CRM tools, and Stripe billing in one connection. | Bolt centers its workflow on building and operating apps, with integrations such as Stripe and external tools through MCP. |
+| Company and growth work | Find people who fit your audience, reach them through ads, social posts, or outreach, and follow up on interested replies. Track customer activity, signups, and sales as you go. | Bolt centers its workflow on building and operating apps, with integrations such as Stripe and external tools through MCP. |
 | Working together | Manage company knowledge, customer records, and business services through Cofounder MCP. | Keep building and improving your app in Bolt, with code, previews, and publishing tools in the same workspace. |
 | Company context | Shared company knowledge you can save, update, and use across your business operations. | The project, code, and connected tools supply context for Bolt’s app-building workflow. |
 | Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan, Pro at $25/month, and Teams at $30/member/month on monthly billing. Token and hosting allowances vary by plan. Bolt billing remains separate when you use the two together. |
@@ -42,11 +42,11 @@ Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [Bolt
 
 ## Add Cofounder for company work
 
-### Handle the business around your app
+### Find and follow up with customers
 
-- Use Cofounder MCP for the day-to-day operations around your app.
-- Manage email, customer support, Google Ads, social posts, prospects, and Stripe billing from the same connection.
-- Keep company knowledge and customer records available across your business workflows.
+- Keep your Bolt checkout and ask Cofounder to find customers for your first paid offer.
+- Run campaigns and follow up with the people who show interest.
+- Review replies, signups, and sales to see what is working.
 
 ## Keep building with Bolt
 
@@ -94,15 +94,15 @@ FAQ
 
 ### How do Bolt and Cofounder complement each other?
 
-Bolt is your app-building workspace. Cofounder MCP handles the rest of the business operations, including email, customer support, CRM, ads, social publishing, and Stripe billing. Use them together to build the product and run the business around it.
+Build your app and set up checkout in Bolt. Give Cofounder a sales goal, then use it to find the audience for your offer, run campaigns, and follow up with interested customers.
 
 ### Do I need to move my app or hosting to use Cofounder?
 
-No. You can keep your app and hosting in Bolt while using Cofounder MCP for business operations. Cofounder also offers hosting and databases if you later choose to use them; moving an app is a separate step.
+No. You can keep your app and hosting in Bolt while Cofounder handles business operations. Cofounder also offers hosting and databases if you later choose to use them; moving an app is a separate step.
 
 ### Does Bolt support MCP?
 
-Yes. Bolt documents connections to external MCP servers for tools and context in its app-building workflow. Specific server connections depend on their authentication and connection requirements. You can keep building in Bolt while using Cofounder MCP for business operations.
+Yes. Bolt documents connections to external MCP servers for tools and context in its app-building workflow. Specific server connections depend on their authentication and connection requirements. You can keep building in Bolt and run business operations in the Cofounder app.
 
 ### What business operations can I manage with Cofounder MCP?
 
@@ -110,7 +110,7 @@ Manage email, customer support, prospecting and CRM, Google Ads, social publishi
 
 ### What does Cofounder cost?
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Starter helps you launch an offer and collect leads. Scale includes 10× the monthly agent and hosting usage, managed Google, Meta, and TikTok ads, social account setup and management, and customer support. Ad spend can require extra balance.
 
 ### When might I need to buy more credits?
 
@@ -125,8 +125,8 @@ Related comparisons:
 
 ## Keep building in Bolt. Add Cofounder for the business around it.
 
-Use Cofounder MCP for email, customers, campaigns, payments, and company context. Keep Bolt at the heart of your app-building workflow.
+Give Cofounder a goal for your Bolt app. Start with the audience you want to reach and the next result you want to see.
 
 [Get Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-bolt__final)
 
-[Setup guide](https://docs.cofounder.co/cli/get-started/connect-an-agent)
+[Connect an agent](https://docs.cofounder.co/get-started/connect-an-agent)

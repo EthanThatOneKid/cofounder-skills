@@ -126,4 +126,4 @@ Use Cofounder for hosting, databases, Google Ads, prospecting, social publishing
 
 [Get started](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-naive__final)
 
-[Connect your agent](https://docs.cofounder.co/cli/get-started/connect-an-agent)
+[Connect your agent](https://docs.cofounder.co/get-started/connect-an-agent)

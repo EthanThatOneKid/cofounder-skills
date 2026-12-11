@@ -5,11 +5,11 @@ Fetched from: https://cofounder.co/alternatives/cofounder-vs-flutterflow.html.md
 
 # FlutterFlow + Cofounder: Build your app. Run your business.
 
-> Build in FlutterFlow. Use Cofounder MCP to handle email, customer support, CRM, ads, billing, and the rest of your business operations.
+> Keep building in FlutterFlow. Use Cofounder’s agents to reach potential customers, follow up on replies, and track signups and sales.
 
 ## Build your app with FlutterFlow. Run your business with Cofounder.
 
-Keep building in FlutterFlow. Use Cofounder MCP to handle email, customer support, CRM, ads, billing, and the rest of your business operations.
+Keep building in FlutterFlow. Give Cofounder a goal, like finding your first paying customers. It can run ads, publish social posts, reach out to prospects, and track replies, signups, and sales.
 
 [Get Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-flutterflow__hero)
 
@@ -19,9 +19,9 @@ Starter is $20/month and Scale is $200/month, both with monthly agent and hostin
 
 USE THEM TOGETHER
 
-## Your app in FlutterFlow. Your business tools in Cofounder.
+## Your app in FlutterFlow. Find customers with Cofounder.
 
-Build and improve your app in FlutterFlow while Cofounder MCP handles the operations around it. Manage customer conversations, find and track prospects, run campaigns, schedule social posts, and manage Stripe billing, with shared company context across the work.
+Tell Cofounder who you want to reach and what counts as success. It can find prospects, run campaigns within your budget, and follow up on interested replies. Check what brought in signups or sales before deciding where to focus next.
 
 ## How FlutterFlow and Cofounder work together
 
@@ -29,12 +29,12 @@ Build and improve your app in FlutterFlow while Cofounder MCP handles the operat
 
 | Area | Cofounder | FlutterFlow |
 | --- | --- | --- |
-| Role in your workflow | Cofounder MCP handles business operations around your FlutterFlow app, from customer support and CRM to ads and Stripe billing. | Build mobile, web, and desktop apps visually with Flutter. |
-| How you work | Use Cofounder MCP for email, customer support, CRM, campaigns, and billing, with your company context available across those workflows. | Use a visual editor to compose screens, wire app logic and data, and preview your Flutter app. |
+| Role in your workflow | Give Cofounder a goal for your FlutterFlow app. Its agents can find prospects, run campaigns, and follow up with customers. | Build mobile, web, and desktop apps visually with Flutter. |
+| How you work | Set your goal in Cofounder on web or iOS and review the results. You can also connect an agent you already use through MCP. | Use a visual editor to compose screens, wire app logic and data, and preview your Flutter app. |
 | Building the product | Add email, billing, customer records, and other business services around the app you build in FlutterFlow. | Build Flutter interfaces and app logic, connect APIs and data, and export source code on eligible plans. |
 | Mobile development | Use Cofounder MCP for customer support, campaigns, CRM, and business services around your mobile product. | Dedicated Flutter workflow with device testing, code and APK downloads, and app-store deployment on eligible plans. |
 | Hosting and data | Use Cofounder MCP alongside your existing app and backend. Managed deployments, databases, and domains are also available when you need them. Usage draws from your credits. | Web publishing plus API, Firebase, and Supabase integrations. Features and deployment options vary by plan. |
-| Company and growth work | Google Ads API access to run campaigns, social post scheduling, a prospecting API to find potential customers and enrich contact and company details, CRM tools, and Stripe billing in one connection. | FlutterFlow concentrates on the application: its screens, logic, data, integrations, testing, and distribution. |
+| Company and growth work | Find people who fit your audience, reach them through ads, social posts, or outreach, and follow up on interested replies. Track customer activity, signups, and sales as you go. | FlutterFlow concentrates on the application: its screens, logic, data, integrations, testing, and distribution. |
 | Company context | Shared company knowledge you can save, update, and use across your business operations. | App screens, logic, data connections, and exported code form the project you work with. |
 | Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan available. Basic is $39 per month with monthly billing, including code download and app-store deployment. Higher plans add collaboration and other capabilities; annual pricing differs. FlutterFlow billing remains separate when you use the two together. |
 
@@ -42,11 +42,11 @@ Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [Flut
 
 ## Add Cofounder for company work
 
-### Handle the business around your app
+### Find and follow up with customers
 
-- Use Cofounder MCP for the day-to-day operations around your app.
-- Manage email, customer support, Google Ads, social posts, prospects, and Stripe billing from the same connection.
-- Keep company knowledge and customer records available across your business workflows.
+- Ask Cofounder to find potential beta testers, invite them to try your app, and track replies.
+- Run campaigns and follow up with the people who show interest.
+- Review replies, signups, and sales to see what is working.
 
 ## Keep building with FlutterFlow
 
@@ -94,15 +94,15 @@ FAQ
 
 ### How do FlutterFlow and Cofounder complement each other?
 
-FlutterFlow is your visual workspace for building Flutter apps. Cofounder MCP handles the rest of the business operations, including email, customer support, CRM, ads, social publishing, and Stripe billing. Use them together to build the product and run the business around it.
+Build, test, and release your app in FlutterFlow. Use Cofounder to recruit beta testers, promote your launch, and handle customer support as more people start using it.
 
 ### Do I need to move my app or backend to use Cofounder?
 
-No. Keep building your app in FlutterFlow and using your existing backend while Cofounder MCP handles business operations. Cofounder also offers hosting and databases if you later choose to use them; moving app resources is a separate step.
+No. Keep building your app in FlutterFlow and using your existing backend while Cofounder handles business operations. Cofounder also offers hosting and databases if you later choose to use them; moving app resources is a separate step.
 
 ### Can I keep FlutterFlow’s mobile development workflow?
 
-Yes. Keep using FlutterFlow for visual app development, device testing, and app-store deployment on eligible plans. Cofounder MCP can handle the customer support, CRM, campaigns, and other business operations around your mobile app. Code export remains available on eligible FlutterFlow plans.
+Yes. Keep using FlutterFlow for visual app development, device testing, and app-store deployment on eligible plans. Cofounder can recruit beta testers, run campaigns, and reply to customers while you use FlutterFlow to ship releases. Code export remains available on eligible FlutterFlow plans.
 
 ### What business operations can I manage with Cofounder MCP?
 
@@ -110,7 +110,7 @@ Manage email, customer support, prospecting and CRM, Google Ads, social publishi
 
 ### What does Cofounder cost?
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Starter helps you launch an offer and collect leads. Scale includes 10× the monthly agent and hosting usage, managed Google, Meta, and TikTok ads, social account setup and management, and customer support. Ad spend can require extra balance.
 
 ### When might I need to buy more credits?
 
@@ -118,8 +118,8 @@ That depends on the services you use. Metered services draw from your balance ba
 
 ## Keep building in FlutterFlow. Add Cofounder for the business around it.
 
-Use Cofounder MCP for email, customers, campaigns, payments, and company context. Keep FlutterFlow at the heart of your app-building workflow.
+Give Cofounder a goal for your FlutterFlow app. Start with the audience you want to reach and the next result you want to see.
 
 [Get Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-flutterflow__final)
 
-[Setup guide](https://docs.cofounder.co/cli/get-started/connect-an-agent)
+[Connect an agent](https://docs.cofounder.co/get-started/connect-an-agent)

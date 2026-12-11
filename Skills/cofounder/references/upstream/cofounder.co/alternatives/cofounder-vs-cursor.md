@@ -1,9 +1,9 @@
-# Give Cursor superpowers with Cofounder
+# Enable Cursor to run a business
 
 Source: https://cofounder.co/alternatives/cofounder-vs-cursor.html.md
 Fetched from: https://cofounder.co/alternatives/cofounder-vs-cursor.html.md
 
-# Give Cursor superpowers with Cofounder
+# Enable Cursor to run a business
 
 > Connect Cursor to Cofounder for hosting, email, CRM, ads, support, SEO, analytics, Stripe billing, and more through one MCP.
 
@@ -11,9 +11,9 @@ COFOUNDER + CURSOR
 
 Cofounder is the only MCP that you'll need to run your business. By Connecting Cofounder, your Cursor agents will have new abilities like running Google Ads campaigns, managing email and customer support, hosting your product, tracking analytics, and much more, all with your company context.
 
-[Add Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-cursor__hero)
+[Connect Cofounder to Cursor](https://docs.cofounder.co/get-started/connect-an-agent#one-click-install)
 
-[Connection guide](https://docs.cofounder.co/cli/get-started/connect-an-agent)
+[See businesses built with Cofounder](https://cofounder.co/live-feed)
 
 Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage.
 
@@ -55,7 +55,7 @@ One connection gives your agents access to the services they need to put plans i
 
    Tell Cursor what you want done. It uses Cofounder’s tools alongside your code and other connections, with the permissions and review settings you choose.
 
-[Follow the connection guide](https://docs.cofounder.co/cli/get-started/connect-an-agent)
+[Follow the connection guide](https://docs.cofounder.co/get-started/connect-an-agent)
 
 WHAT COFOUNDER ADDS TO YOUR BILL
 
@@ -103,6 +103,6 @@ You work with Cursor directly and use its permissions and review settings to con
 
 Connect Cofounder once. Give your Cursor agents the services and context to run your business.
 
-[Add Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-cursor__final)
+[Connect Cofounder to Cursor](https://docs.cofounder.co/get-started/connect-an-agent#one-click-install)
 
-[Connect to Cursor](https://docs.cofounder.co/cli/get-started/connect-an-agent)
+[Connection guide](https://docs.cofounder.co/get-started/connect-an-agent)

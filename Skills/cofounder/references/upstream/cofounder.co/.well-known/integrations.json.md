@@ -11,7 +11,7 @@ Fetched from: https://cofounder.co/.well-known/integrations.json
       "type": "oauth2",
       "label": "Cofounder account",
       "generateUrl": "https://app.cofounder.co/login",
-      "setup": "Create or sign in to a Cofounder account at https://app.cofounder.co/login (email/password, Google, or GitHub). MCP clients discover the authorization server through the protected-resource metadata at https://api.superoptimizers.cofounder.co/.well-known/oauth-protected-resource and complete the hosted Supabase OAuth 2.1 flow in the browser — no manual credential is needed. The cofounder CLI runs the same flow with `cofounder auth login`."
+      "setup": "Create or sign in to a Cofounder account at https://app.cofounder.co/login (email/password, Google, or GitHub). MCP clients discover the authorization server through the protected-resource metadata at https://api.cofounder.co/.well-known/oauth-protected-resource and complete the hosted Supabase OAuth 2.1 flow in the browser — no manual credential is needed. The cofounder CLI runs the same flow with `cofounder auth login`."
     },
     "cofounder-session-token": {
       "type": "bearer",
@@ -30,7 +30,7 @@ Fetched from: https://cofounder.co/.well-known/integrations.json
       "slug": "cofounder-mcp",
       "name": "Cofounder MCP server",
       "docs": "https://docs.cofounder.co/cli/get-started/connect-an-agent",
-      "url": "https://api.superoptimizers.cofounder.co/mcp",
+      "url": "https://api.cofounder.co/mcp",
       "transports": ["streamable-http"],
       "basis": {
         "via": "declared",
@@ -76,8 +76,8 @@ Fetched from: https://cofounder.co/.well-known/integrations.json
       "slug": "cofounder-api",
       "name": "Cofounder Agent-First API",
       "docs": "https://docs.cofounder.co/cli",
-      "url": "https://api.superoptimizers.cofounder.co/cofounder-cli/v1",
-      "spec": "https://api.superoptimizers.cofounder.co/openapi.json",
+      "url": "https://api.cofounder.co/cofounder-cli/v1",
+      "spec": "https://api.cofounder.co/openapi.json",
       "basis": {
         "via": "declared",
         "source": "https://cofounder.co/.well-known/integrations.json"
