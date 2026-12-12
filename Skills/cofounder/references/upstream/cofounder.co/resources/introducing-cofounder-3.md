@@ -70,4 +70,4 @@ No. Usage by Cofounder's own agents is included in your plan. If you connect an 
 
 ### How is Cofounder 3 different from Polsia?
 
-Polsia relaunches on December 15 as a personal assistant for your email and messages, while Cofounder builds and runs your business. Our [comparison of Cofounder and Polsia](/alternatives/cofounder-vs-polsia) covers what’s changing and how to move a Polsia business.
+Polsia now focuses on a personal assistant for your email and messages, while Cofounder builds and runs your business. Our [comparison of Cofounder and Polsia](/alternatives/cofounder-vs-polsia) covers what’s changing and how to move a Polsia business.

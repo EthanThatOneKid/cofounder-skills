@@ -307,7 +307,7 @@
       "source_url": "https://docs.cofounder.co/guide/slideshows",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/slideshows.md",
-      "sha256": "a84202ec817d4b48fbd4f272e5823aff142aab30de91d658bb7739c8187b9a57"
+      "sha256": "fb1bac8b0f90ff223c2deb8ec54c497277a4354c09ee0a1bfc26f95fb1a36ff5"
     },
     {
       "title": "Tasks",
@@ -321,7 +321,7 @@
       "source_url": "https://docs.cofounder.co/guide/verifiers",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/verifiers.md",
-      "sha256": "61ea7c558957f904779fbc19495af5e8c62f7a233ea96c03382549cb661dc48f"
+      "sha256": "d50ea99bee4326cf912512f0d5240c9d5a3ab09d00270ce225689700eaaa01a9"
     },
     {
       "title": "Watch It Run",
@@ -356,7 +356,7 @@
       "source_url": "https://cofounder.co/pricing.html.md",
       "fetched_from": "https://cofounder.co/pricing.html.md",
       "path": "cofounder.co/pricing.md",
-      "sha256": "2b368bdd06829104951d34c0e05b6aefcafd1dc932ad6d425a99c8e25b9f5d3a"
+      "sha256": "d14f50a441a88b1315e18d7fbd0daeed3cd33efda68609432b0a0de4cd2aaf84"
     },
     {
       "title": "Cofounder for College Students",
@@ -412,7 +412,7 @@
       "source_url": "https://cofounder.co/alternatives/cofounder-vs-polsia.html.md",
       "fetched_from": "https://cofounder.co/alternatives/cofounder-vs-polsia.html.md",
       "path": "cofounder.co/alternatives/cofounder-vs-polsia.md",
-      "sha256": "38964fdd2c7f8dfb4c240e7db6bda8fbc4d3b2d791242b049a9cc44c05eb8a41"
+      "sha256": "18da5cce4b8706b4c16ae2fc88f20004889052857790a822bc917fccb889302e"
     },
     {
       "title": "Cofounder vs NanoCorp: Run a Business From Your AI Assistant",
@@ -538,7 +538,7 @@
       "source_url": "https://cofounder.co/resources/introducing-cofounder-3.md",
       "fetched_from": "https://cofounder.co/resources/introducing-cofounder-3.md",
       "path": "cofounder.co/resources/introducing-cofounder-3.md",
-      "sha256": "504419f484d94fd6201d810244d251224075d1b5fbc15eeeb4b536871f794467"
+      "sha256": "311fd8130178b432a737abc960aadb96cdf0a15fdbaad839c1caa1cf9d570ffe"
     },
     {
       "title": "Cofounder and Ramp bring incorporation to founders",

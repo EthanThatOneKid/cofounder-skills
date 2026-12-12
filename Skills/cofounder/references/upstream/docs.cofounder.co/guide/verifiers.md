@@ -28,10 +28,7 @@ on-image wording and accompanying copy together; the result is finished text.
 Use `content` for paid ad creative, finished campaign images and videos, and
 reviewing raw `media_generate` images or videos before showing them to the
 founder, uploading ad assets, or posting. For Meta, Instagram, and TikTok
-carousels, use the dedicated social carousel workflow (`social_carousels_*`,
-or `slideshows_generate` when managed carousels are unavailable on the plan) on
-the full Cofounder MCP (`/mcp`) instead of `content`; `/mcp/founder` exposes
-only verifier operations.
+carousels, use `social_posts_produce` on the full Cofounder MCP (`/mcp`).
 
 Content runs default to one finished piece. Open briefs compare a few text
 concepts before producing only the selected direction. Static ad images and

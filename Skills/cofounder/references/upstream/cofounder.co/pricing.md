@@ -28,7 +28,7 @@ Cofounder runs customer acquisition, branded content, and support autonomously.
 
 - Everything in Starter, with 10× monthly agent and hosting usage
 - Cofounder sets up and runs Meta and TikTok ads for you
-- Cofounder-managed TikTok account (where available) & carousels, plus connect up to 3 social accounts
+- Cofounder-managed TikTok account (where available), plus connect up to 3 social accounts
 - Autonomous customer support inbox and replies
 - 10 email inboxes on your own domain, then $2/month each
 - Up to 10 custom domains and 50 background watches
