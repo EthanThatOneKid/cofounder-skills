@@ -9,7 +9,7 @@ Fetched from: https://cofounder.co/alternatives/cofounder-vs-claude-code.html.md
 
 COFOUNDER + CLAUDE CODE
 
-Cofounder is the only MCP that you'll need to run your business. By Connecting Cofounder, your Claude Code agents will have new abilities like running Google Ads campaigns, managing email and customer support, hosting your product, tracking analytics, and much more, all with your company context.
+Cofounder is the only MCP that you'll need to run your business. By connecting Cofounder, your Claude Code agents will have new abilities like running Google Ads campaigns, managing email and customer support, hosting your product, tracking analytics, and much more, all with your company context.
 
 [Connect Cofounder to Claude Code](https://docs.cofounder.co/get-started/connect-an-agent#one-command-per-host)
 

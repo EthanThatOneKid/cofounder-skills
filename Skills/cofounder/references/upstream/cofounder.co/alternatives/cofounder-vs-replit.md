@@ -33,10 +33,10 @@ Tell Cofounder who you want to reach and what counts as success. It can find pro
 | How you work | Set your goal in Cofounder on web or iOS and review the results. You can also connect an agent you already use through MCP. | Work in Replit’s workspace with its agent, editing tools, integrations, and publishing features. |
 | Building the product | Add email, billing, customer records, and other business services around the app you build in Replit. | Create and improve apps, sites, and other artifacts using Replit’s agent and visual and code editing tools. |
 | Hosting and data | Use Cofounder MCP alongside your existing hosting. Managed deployments, databases, and domains are also available when you need them. Usage draws from your credits. | Build and run apps using Replit’s workspace, hosting, databases, and connected services. |
-| Company and growth work | Find people who fit your audience, reach them through ads, social posts, or outreach, and follow up on interested replies. Track customer activity, signups, and sales as you go. | Replit Pro can set up and launch Google Ads from Agent and add conversion tracking. Replit also supports finding and enriching leads. |
+| Company and growth work | Find people who fit your audience, reach them through ads, social posts, or outreach, and follow up on interested replies. Track customer activity, signups, and sales as you go. | Replit Pro can launch Google Ads and set up conversion tracking. Replit Missions can coordinate agents toward a defined sales goal, from researching accounts to preparing outreach for approval. |
 | Working together | Manage company knowledge, customer records, and business services through Cofounder MCP. | Keep building and improving your app in Replit, with code and publishing tools in the same workspace. |
 | Company context | Shared company knowledge you can save, update, and use across your business operations. | Keeps the project, files, agent work, and connected services together in its workspace. |
-| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free Starter plan. Core starts at $18/month and Pro at $90/month when billed annually ($20 and $100 when billed monthly). Usage above included credits can cost extra. Replit billing remains separate when you use the two together. |
+| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Core is $20/month and Pro starts at $100/month on monthly billing. Starter is closed to new builders, and eligible new users can try Core free for three days. Usage above included credits can cost extra. Replit is billed separately. |
 
 Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [Replit pricing](https://replit.com/pricing) for current plans and usage charges.
 
@@ -102,7 +102,7 @@ No. You can keep your app and hosting in Replit while Cofounder handles business
 
 ### Can Replit do more than build apps?
 
-Yes. Replit Pro can set up Google Ads, create campaign assets, and add conversion tracking from its Agent. Replit also offers prospecting and lead enrichment. Cofounder adds ongoing outreach, social publishing, follow-up, and support around the app.
+Yes. Replit Pro can set up Google Ads, create campaign assets, and add conversion tracking. Replit also offers prospecting and lead enrichment. With Missions, agents can work toward a defined goal within your budget and approval rules, for example by researching prospects, preparing outreach, and reviewing replies. Use Cofounder when you want its agents running day-to-day growth and support through your company’s accounts.
 
 ### What business operations can I manage with Cofounder MCP?
 

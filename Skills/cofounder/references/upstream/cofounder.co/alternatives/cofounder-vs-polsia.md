@@ -25,7 +25,7 @@ Polsia started as a company builder, sold as “AI That Runs Your Company While 
 
 ### What Polsia companies pay
 
-Company builder plans run from $20 to $200 a month in credits, and Polsia keeps a 3% fee on each customer payment before Stripe’s fees. Polsia doesn’t refund charges, so cancel before your renewal date if you don’t want the next one.
+Polsia has listed paid company-builder plans starting at $20 per month. Check your account for current prices and credit allowances. Polsia’s standard platform fee is 3% per customer payment, in addition to Stripe’s processing fees. Some checkouts are exempt from Polsia’s fee. Subscription payments are generally nonrefundable. Cancel before your renewal date to avoid the next charge.
 
 ### If you run a business on Polsia
 
@@ -43,7 +43,7 @@ Polsia is a real company with published plans, terms of service and a help cente
 
 ### Polsia review: should you start a company on Polsia now?
 
-If you want AI to build and run a company, it’s a risky place to start one. Polsia now focuses on a personal assistant, hasn’t said whether the company builder will continue, and doesn’t refund charges.
+If you want AI to build and run a company, it’s a risky place to start one. Polsia now focuses on a personal assistant, hasn’t said whether the company builder will continue, and generally doesn’t refund subscription payments.
 
 ### What happens to my Polsia company?
 
@@ -59,7 +59,9 @@ Yes. Download your code from Polsia, then start a Cofounder company from that co
 
 ### How does Cofounder’s pricing compare with Polsia’s?
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Usage by Cofounder’s own agents is included, so you don’t need a separate AI subscription. Polsia’s company builder plans run from $20 to $200 a month, and Polsia keeps a 3% fee on each customer payment. See [Cofounder pricing](https://cofounder.co/pricing).
+Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Usage by Cofounder’s own agents is included, so you don’t need a separate AI subscription. Polsia has listed paid company-builder plans starting at $20 per month. Check your account for current prices and credit allowances. Polsia’s standard platform fee is 3% per customer payment, in addition to Stripe’s processing fees. Some checkouts are exempt from Polsia’s fee. See [Cofounder pricing](https://cofounder.co/pricing).
+
+[Try Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-polsia__final)
 
 ## Run your business with Cofounder
 - [Get your business online](https://cofounder.co/alternatives/cofounder-vs-polsia#get-online): Give your agent a goal and have it build and publish your site.

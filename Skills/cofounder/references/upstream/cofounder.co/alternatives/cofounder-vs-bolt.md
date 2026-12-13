@@ -33,7 +33,7 @@ Tell Cofounder who you want to reach and what counts as success. It can find pro
 | How you work | Set your goal in Cofounder on web or iOS and review the results. You can also connect an agent you already use through MCP. | Work with Bolt’s agent in its editor, preview the app, make visual or code changes, and publish. |
 | Building the product | Add email, billing, customer records, and other business services around the app you build in Bolt. | Generate and iterate on an app, with code editing, previews, GitHub integration, and deployment tools. |
 | Hosting and data | Use Cofounder MCP alongside your existing hosting. Managed deployments, databases, and domains are also available when you need them. Usage draws from your credits. | Bolt Cloud provides hosting, domains, and databases; integrations include Supabase and Netlify. |
-| Company and growth work | Find people who fit your audience, reach them through ads, social posts, or outreach, and follow up on interested replies. Track customer activity, signups, and sales as you go. | Bolt centers its workflow on building and operating apps, with integrations such as Stripe and external tools through MCP. |
+| Company and growth work | Find people who fit your audience, reach them through ads, social posts, or outreach, and follow up on interested replies. Track customer activity, signups, and sales as you go. | Bolt focuses on building and operating apps, with integrations such as Stripe. Its paid plans also include connectors for external tools through MCP. |
 | Working together | Manage company knowledge, customer records, and business services through Cofounder MCP. | Keep building and improving your app in Bolt, with code, previews, and publishing tools in the same workspace. |
 | Company context | Shared company knowledge you can save, update, and use across your business operations. | The project, code, and connected tools supply context for Bolt’s app-building workflow. |
 | Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan, Pro at $25/month, and Teams at $30/member/month on monthly billing. Token and hosting allowances vary by plan. Bolt billing remains separate when you use the two together. |
@@ -54,7 +54,7 @@ Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [Bolt
 
 - Keep prompting, previewing, and editing your app in Bolt’s browser workspace.
 - Keep your existing Bolt Cloud hosting and database services while adding Cofounder for company work.
-- Continue extending Bolt’s building workflow with its integrations and external MCP tools.
+- Extend your Bolt workflow with integrations and, on a paid plan, MCP connectors.
 
 ## [More of your business. One place.](https://cofounder.co/alternatives/cofounder-vs-bolt#business-tools)
 
@@ -102,7 +102,7 @@ No. You can keep your app and hosting in Bolt while Cofounder handles business o
 
 ### Does Bolt support MCP?
 
-Yes. Bolt documents connections to external MCP servers for tools and context in its app-building workflow. Specific server connections depend on their authentication and connection requirements. You can keep building in Bolt and run business operations in the Cofounder app.
+Yes. Bolt includes built-in and custom MCP connectors on Pro, Teams, and Enterprise. Each connector has its own setup and authentication requirements. You can keep building in Bolt and run business operations in the Cofounder app.
 
 ### What business operations can I manage with Cofounder MCP?
 

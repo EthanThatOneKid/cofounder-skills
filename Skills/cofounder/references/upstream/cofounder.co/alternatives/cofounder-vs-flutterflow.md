@@ -29,14 +29,14 @@ Tell Cofounder who you want to reach and what counts as success. It can find pro
 
 | Area | Cofounder | FlutterFlow |
 | --- | --- | --- |
-| Role in your workflow | Give Cofounder a goal for your FlutterFlow app. Its agents can find prospects, run campaigns, and follow up with customers. | Build mobile, web, and desktop apps visually with Flutter. |
-| How you work | Set your goal in Cofounder on web or iOS and review the results. You can also connect an agent you already use through MCP. | Use a visual editor to compose screens, wire app logic and data, and preview your Flutter app. |
-| Building the product | Add email, billing, customer records, and other business services around the app you build in FlutterFlow. | Build Flutter interfaces and app logic, connect APIs and data, and export source code on eligible plans. |
+| Role in your workflow | Give Cofounder a goal for your FlutterFlow app. Its agents can find prospects, run campaigns, and follow up with customers. | Build mobile and web apps with Flutter. Studio can also generate alpha macOS and Windows project code to build and debug outside Studio. |
+| How you work | Set your goal in Cofounder on web or iOS and review the results. You can also connect an agent you already use through MCP. | Describe your app to FlutterFlow’s agent, or build and edit screens, logic, and data visually in FlutterFlow Studio. |
+| Building the product | Add email, billing, customer records, and other business services around the app you build in FlutterFlow. | Build Flutter interfaces and app logic and connect APIs and data. FlutterFlow Studio offers source code export on eligible plans. |
 | Mobile development | Use Cofounder MCP for customer support, campaigns, CRM, and business services around your mobile product. | Dedicated Flutter workflow with device testing, code and APK downloads, and app-store deployment on eligible plans. |
 | Hosting and data | Use Cofounder MCP alongside your existing app and backend. Managed deployments, databases, and domains are also available when you need them. Usage draws from your credits. | Web publishing plus API, Firebase, and Supabase integrations. Features and deployment options vary by plan. |
 | Company and growth work | Find people who fit your audience, reach them through ads, social posts, or outreach, and follow up on interested replies. Track customer activity, signups, and sales as you go. | FlutterFlow concentrates on the application: its screens, logic, data, integrations, testing, and distribution. |
 | Company context | Shared company knowledge you can save, update, and use across your business operations. | App screens, logic, data connections, and exported code form the project you work with. |
-| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan available. Basic is $39 per month with monthly billing, including code download and app-store deployment. Higher plans add collaboration and other capabilities; annual pricing differs. FlutterFlow billing remains separate when you use the two together. |
+| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan available. One subscription covers FlutterFlow and Studio. Basic is $39/month on monthly billing and includes Studio code download and app-store deployment. Higher plans add collaboration and other features. FlutterFlow is billed separately. |
 
 Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [FlutterFlow pricing](https://www.flutterflow.io/pricing) for current plans and usage charges.
 
@@ -52,7 +52,7 @@ Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [Flut
 
 ### Keep building your app in FlutterFlow
 
-- Keep visual control over your Flutter app’s screens, logic, and data.
+- Build with FlutterFlow’s agent or keep visual control over screens, logic, and data in Studio.
 - Keep using FlutterFlow’s mobile development workflow, with device testing and app-store deployment on eligible plans.
 - Use eligible plans to export Flutter source code when you want to continue development outside the visual editor.
 
@@ -102,7 +102,7 @@ No. Keep building your app in FlutterFlow and using your existing backend while 
 
 ### Can I keep FlutterFlow’s mobile development workflow?
 
-Yes. Keep using FlutterFlow for visual app development, device testing, and app-store deployment on eligible plans. Cofounder can recruit beta testers, run campaigns, and reply to customers while you use FlutterFlow to ship releases. Code export remains available on eligible FlutterFlow plans.
+Yes. Build by describing the app to FlutterFlow or edit it visually in Studio. Use FlutterFlow for device testing and app-store releases on eligible plans. Cofounder can recruit beta testers, run campaigns, and reply to customers. Studio offers code export on eligible plans.
 
 ### What business operations can I manage with Cofounder MCP?
 

@@ -9,7 +9,7 @@ Fetched from: https://cofounder.co/alternatives/cofounder-vs-codex.html.md
 
 COFOUNDER + CODEX
 
-Cofounder is the only MCP that you'll need to run your business. By Connecting Cofounder, your Codex agents will have new abilities like running Google Ads campaigns, managing email and customer support, hosting your product, tracking analytics, and much more, all with your company context.
+Cofounder is the only MCP that you'll need to run your business. By connecting Cofounder, your Codex agents will have new abilities like running Google Ads campaigns, managing email and customer support, hosting your product, tracking analytics, and much more, all with your company context.
 
 [Connect Cofounder to Codex](https://docs.cofounder.co/get-started/connect-an-agent#one-command-per-host)
 
@@ -63,7 +63,7 @@ WHAT COFOUNDER ADDS TO YOUR BILL
 
 Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
-Your Codex subscription and model usage remain separate.
+Any charges for your ChatGPT plan or OpenAI API usage remain separate from Cofounder.
 
 [See Cofounder pricing](https://cofounder.co/pricing)
 
