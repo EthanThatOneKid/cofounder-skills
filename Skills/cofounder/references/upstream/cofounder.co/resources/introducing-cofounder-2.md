@@ -7,6 +7,8 @@
 - Canonical: https://cofounder.co/resources/introducing-cofounder-2
 - Image: https://cofounder.co/resources/emailbanner.png (Announcing Cofounder 2 banner)
 
+**December 2026 update.** This article introduced Cofounder 2. Cofounder 3 includes its own agents on both the $20 Starter and $200 Scale monthly company plans. [Meet Cofounder 3](/resources/introducing-cofounder-3) · [See current pricing](/pricing)
+
 Cofounder 2 is the infrastructure for the one person billion dollar company - orchestrating agents across engineering, sales, marketing, ops, and design.
 
 It is the operating system for your whole business - handling everything from shipping features and discovering leads to writing and distributing content. With Cofounder, you can build a company as a solo founder.

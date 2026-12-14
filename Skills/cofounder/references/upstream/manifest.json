@@ -4,7 +4,7 @@
     "site_map_url": "https://cofounder.co/llms.txt"
   },
   "output_dir": "Skills/cofounder/references/upstream",
-  "count": 85,
+  "count": 87,
   "failure_count": 0,
   "failures": [],
   "items": [
@@ -247,6 +247,13 @@
       "sha256": "cdf601428e2f12bb075321cff9d798ad00ffe1cfd7d189d42fe864c742a2a684"
     },
     {
+      "title": "Email Deliverability",
+      "source_url": "https://docs.cofounder.co/guide/email-deliverability",
+      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
+      "path": "docs.cofounder.co/guide/email-deliverability.md",
+      "sha256": "405e957a74a0b2f1c840dc14472a06879f96ec54f758ba9ef17112446e9f38fb"
+    },
+    {
       "title": "Email",
       "source_url": "https://docs.cofounder.co/guide/email",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
@@ -345,11 +352,11 @@
       "sha256": "573cdf46bbd858dd9ca6de1c938a3f8a6b434c1e5b4b168ba77595aaf110f575"
     },
     {
-      "title": "Cofounder lets you run an entire company with AI",
+      "title": "Cofounder builds entire companies with AI",
       "source_url": "https://cofounder.co/index.html.md",
       "fetched_from": "https://cofounder.co/index.html.md",
       "path": "cofounder.co/index.md",
-      "sha256": "6a7a2d232df66a6c05a4ad758ae9f598c2a80ef52f5115b87be198ca5328ee41"
+      "sha256": "54fe7dbc143823414b70660c8f10973ecd06f65022285834cda6bf6e0708e132"
     },
     {
       "title": "Pricing",
@@ -371,6 +378,13 @@
       "fetched_from": "https://cofounder.co/incorporation.html.md",
       "path": "cofounder.co/incorporation.md",
       "sha256": "f48a9a5adcf67482c4b83dd5ab6a4655a3bcd437b566a64df0de7c076234796d"
+    },
+    {
+      "title": "How Cofounder gets paying customers for your app",
+      "source_url": "https://cofounder.co/get-customers.html.md",
+      "fetched_from": "https://cofounder.co/get-customers.html.md",
+      "path": "cofounder.co/get-customers.md",
+      "sha256": "c41eebfb654bec2738ba0c19084cc7333eaf112876fc18f153f61432e0b2f064"
     },
     {
       "title": "Resources",
@@ -566,7 +580,7 @@
       "source_url": "https://cofounder.co/resources/introducing-cofounder-2.md",
       "fetched_from": "https://cofounder.co/resources/introducing-cofounder-2.md",
       "path": "cofounder.co/resources/introducing-cofounder-2.md",
-      "sha256": "dfd516e0376b29ac5af221ccfc3bb21c0f25c0fdaa86e9c702648a9ce95ab1c3"
+      "sha256": "de4ff6e6305e293380b1a0a2dc60423e730bf863b7e3cb2bee97e8c2fefaa81f"
     },
     {
       "title": "An Update on Cofounder 1",
