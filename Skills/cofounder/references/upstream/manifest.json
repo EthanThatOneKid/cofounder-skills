@@ -13,7 +13,7 @@
       "source_url": "https://docs.cofounder.co/introduction",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/introduction.md",
-      "sha256": "505cdb871980470ac041b23734fb371e4e5f78f0e4c4f5cf62316a01861c578a"
+      "sha256": "166e684a23164cb131c19d3c8c300314a5ca1a1daa26bcfd0836f9cbefc1a146"
     },
     {
       "title": "Migrating from the Web App",
@@ -279,7 +279,7 @@
       "source_url": "https://docs.cofounder.co/guide/media",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/media.md",
-      "sha256": "e91e4fbac6506a40a8a64793ed12fa911e937cced1eab0ed0ac64ec77b157c74"
+      "sha256": "b494782c50fbb892ec753836470c2bd7ab8544df208ab813b3a2e6be98d46ebe"
     },
     {
       "title": "Meetings",
@@ -310,11 +310,11 @@
       "sha256": "5f47ba75f2d85020853a4351eb4031972feed5e5fe9a729efa438eb0a59c3a38"
     },
     {
-      "title": "Slideshows",
+      "title": "Social Videos and Slideshows",
       "source_url": "https://docs.cofounder.co/guide/slideshows",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/slideshows.md",
-      "sha256": "fb1bac8b0f90ff223c2deb8ec54c497277a4354c09ee0a1bfc26f95fb1a36ff5"
+      "sha256": "df8141aff6e3172c1c10e5325cc88c17a1e0c8d414aeb934f7a8cd9c868af3fa"
     },
     {
       "title": "Tasks",
