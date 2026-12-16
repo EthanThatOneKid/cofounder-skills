@@ -4,7 +4,7 @@
     "site_map_url": "https://cofounder.co/llms.txt"
   },
   "output_dir": "Skills/cofounder/references/upstream",
-  "count": 87,
+  "count": 88,
   "failure_count": 0,
   "failures": [],
   "items": [
@@ -167,7 +167,7 @@
       "source_url": "https://docs.cofounder.co/guide/ads",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/ads.md",
-      "sha256": "aca4ab2a8f15900b116f5b68d73dba154e6e7141a74ca079ce888d7fd89f8505"
+      "sha256": "14600894a8915d7e7ff554962bac6c86825aec1afe8baa220e25569e82624821"
     },
     {
       "title": "Analytics Dashboard",
@@ -195,7 +195,7 @@
       "source_url": "https://docs.cofounder.co/guide/company-knowledge",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/company-knowledge.md",
-      "sha256": "81f244ad28960acd4f7bacf9e995386e1d46e0c9265dc5836c425bb92f4c1c5e"
+      "sha256": "f82286ea0698b501f8983e9438445c1708a73194e43c0bfa66ba0c13573d7749"
     },
     {
       "title": "Create a Company",
@@ -272,14 +272,14 @@
       "source_url": "https://docs.cofounder.co/guide/managed-setup",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/managed-setup.md",
-      "sha256": "8ddc568f547b095d6df026fe78345956d2760b062620d9b84c5210e5952fca93"
+      "sha256": "3109eb1c8ee92295e3e895d8b35b8a7241532c60fdd36832f8a261684f3f7dd8"
     },
     {
       "title": "Media",
       "source_url": "https://docs.cofounder.co/guide/media",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/media.md",
-      "sha256": "b494782c50fbb892ec753836470c2bd7ab8544df208ab813b3a2e6be98d46ebe"
+      "sha256": "f44b3957778017c4910baa026af936d9275d4c2f89fd3edeabb369faf0475b6d"
     },
     {
       "title": "Meetings",
@@ -293,7 +293,14 @@
       "source_url": "https://docs.cofounder.co/guide/payments",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/payments.md",
-      "sha256": "c26604ed558bc94759ecc3e94c59ea912c8b8eb03a7ab60ca476c35839783068"
+      "sha256": "932762c614b8686583b1a2281db7feb3dfd82ced5e547d4ca8ecd612a076883e"
+    },
+    {
+      "title": "Printful Fulfillment",
+      "source_url": "https://docs.cofounder.co/guide/printful",
+      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
+      "path": "docs.cofounder.co/guide/printful.md",
+      "sha256": "d1daff989d86b14a38b372eeb60fde4ccad85dd9b4d0fc570d3f04843b1f62c4"
     },
     {
       "title": "Research",
@@ -310,11 +317,11 @@
       "sha256": "5f47ba75f2d85020853a4351eb4031972feed5e5fe9a729efa438eb0a59c3a38"
     },
     {
-      "title": "Social Videos and Slideshows",
+      "title": "Social Videos and Carousels",
       "source_url": "https://docs.cofounder.co/guide/slideshows",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/slideshows.md",
-      "sha256": "df8141aff6e3172c1c10e5325cc88c17a1e0c8d414aeb934f7a8cd9c868af3fa"
+      "sha256": "1f1de7ccd8ed4b96dfacd897689c7705139db8b20059c842367f64879d0f17b6"
     },
     {
       "title": "Tasks",
@@ -328,7 +335,7 @@
       "source_url": "https://docs.cofounder.co/guide/verifiers",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/verifiers.md",
-      "sha256": "d50ea99bee4326cf912512f0d5240c9d5a3ab09d00270ce225689700eaaa01a9"
+      "sha256": "5039673aa2606faaace6c7f372b20d3f54594365af9043122ce23afc95236c9c"
     },
     {
       "title": "Watch It Run",

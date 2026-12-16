@@ -3,8 +3,8 @@
 Source: https://docs.cofounder.co/guide/payments
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Take payments with Stripe. Test your checkout in a sandbox, connect your live account, sell pricing plans, and handle refunds and cancellations.
+**Description:** Test checkout, take live payments, and handle refunds and cancellations with your company’s payment provider.
 
-Take payments with Stripe. Your agent sets up Stripe for your company, builds
-and tests your checkout in a sandbox that charges no one, and takes real
-payments once you connect your live Stripe account.
+Your agent builds and tests checkout with your company's payment provider.
+New companies start with Cofounder Payments. Existing subscriptions stay
+with the provider that created them.

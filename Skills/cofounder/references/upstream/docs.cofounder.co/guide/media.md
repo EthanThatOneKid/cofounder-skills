@@ -3,13 +3,13 @@
 Source: https://docs.cofounder.co/guide/media
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Make images, SVGs, short videos, and speech audio and save them to the company Library.
+**Description:** Create assets for your company Library and check existing media jobs.
 
-Ask your agent for site art, a logo or icon, campaign creative, a short
-clip for a social post, or spoken audio. It makes the file and saves it to
-the company Library, where you and your agent can reuse it.
+Ask your agent for site art, a logo or campaign images. It saves the files
+to your company Library for reuse.
 
-[Short social video generation](/guide/slideshows#make-a-short-social-video)
-requires Scale and isn't available to every company yet. Where available, try
-it first for an organic post with one on-screen hook. Use custom video below
-for dialogue, multiple scenes or a specific length.
+For video, say whether you want a post or a file and whether you need
+speech. Ask your agent to check your company's access before generating
+footage. [Ten-second clips](/guide/slideshows#make-a-short-social-video)
+use on-screen text without narration and aren't available to every company
+yet. If no format fits, your agent can review or edit existing footage.

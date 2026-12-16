@@ -3,7 +3,7 @@
 Source: https://docs.cofounder.co/guide/verifiers
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Create or improve paid ad creative, campaign images and videos, copy, website designs and market strategy from context and optional content.
+**Description:** Create or improve paid ad creative, campaign images, supplied videos, copy, website designs and market strategy from context and optional content.
 
 Choose a verifier and provide the goals and references it should work from.
 The working agent creates or improves the deliverables and returns the finished
@@ -14,7 +14,7 @@ services.
 
 | Verifier | Output |
 | --- | --- |
-| `content` | Finished paid ad creative, campaign images and videos, and accompanying copy saved to the company Library with preview and download links |
+| `content` | Static ads, campaign images, reviewed videos and accompanying copy saved to the company Library with preview and download links |
 | `copy` | Finished text, including image-ad copy |
 | `website` | Library ZIP containing improved frames, implementation files and an implementation handoff selected from your brief |
 | `market` | Market strategy covering the ICP, audience and approach to building the business |
@@ -25,14 +25,18 @@ a working customer application. Content runs create assets; they do not publish 
 
 Use `copy` for image-ad wording. Supply the image to review its headline,
 on-image wording and accompanying copy together; the result is finished text.
-Use `content` for paid ad creative, finished campaign images and videos, and
-reviewing raw `media_generate` images or videos before showing them to the
+Use `content` for static ads, campaign images and reviewing supplied
+creative before showing it to the
 founder, uploading ad assets, or posting. For Meta, Instagram, and TikTok
 carousels, use `social_posts_produce` on the full Cofounder MCP (`/mcp`).
 
 Content runs default to one finished piece. Open briefs compare a few text
-concepts before producing only the selected direction. Static ad images and
-videos use creative research, reference inspection and media production. Supply
-existing images or videos in `content` to review or improve them. Include any
+concepts before producing only the selected direction. For organic posts,
+the worker can research a hook or format when the brief leaves it open. For
+paid ads, include any Ad Library examples in the brief. The worker can
+proceed without them.
+
+Supply existing images or videos in `content` for review or edits.
+Content runs cannot generate footage. Include any
 existing generation brief or context. The agent inspects them first, preserves
 useful work and can return an already suitable piece unchanged.

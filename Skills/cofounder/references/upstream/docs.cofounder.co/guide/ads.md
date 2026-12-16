@@ -3,7 +3,7 @@
 Source: https://docs.cofounder.co/guide/ads
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Run paid ads on the ad accounts your company already has. Connect them, research what works, create campaigns, cap spending, and track results.
+**Description:** Run paid ads on the ad accounts your company already has. Research what works, create campaigns, cap spending, and track results.
 
 Run paid ads on the ad accounts your company already has, on Google, Meta,
 LinkedIn, TikTok, and other platforms. Your agent researches what works,
