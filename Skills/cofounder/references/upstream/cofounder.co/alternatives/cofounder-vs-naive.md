@@ -15,7 +15,7 @@ Cofounder bundles hosting, databases, ads, prospecting, Stripe billing, and comp
 
 [See pricing](https://cofounder.co/pricing)
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage.
+Scale is $200/month per company, with monthly agent and hosting usage.
 
 Quick recommendation
 
@@ -34,7 +34,7 @@ Cofounder brings hosting, databases, prospecting, social publishing, ads, billin
 | Who runs the agent | Cofounder's own agents can plan and do the work, or you can choose an external agent. Either way, Cofounder supplies the company tools and services. | Provides infrastructure for running agents, including model inference and computers, alongside tools that agents can call. |
 | Product development | Your coding agent gets hosting, database management, and deployment tools in one connection. Setup accepts existing GitHub code, a local project, or a new starter. | Offers agent environments and business infrastructure for building and running apps, workflows, and company systems. |
 | Company work | Run campaigns through the Google Ads API, schedule social posts, find customers through a prospecting API, enrich contact and company details in your CRM, and handle Stripe billing. Shared company context keeps your agent up to date on the business. | Company templates package prebuilt agent teams and tools, including content and media workflows. You can also build your own systems from its primitives. |
-| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Naïve provides 50 free credits to try its tools. A paid plan is required to launch a company template. Standard is $20/month for 1,000 credits and Pro is $200/month for 10,000 credits. Unused credits don’t expire. Tool use draws from your balance, which you can top up at the same rates. |
+| Pricing | Scale is $200/month per company, with monthly agent and hosting usage. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Naïve provides 50 free credits to try its tools. A paid plan is required to launch a company template. Standard is $20/month for 1,000 credits and Pro is $200/month for 10,000 credits. Unused credits don’t expire. Tool use draws from your balance, which you can top up at the same rates. |
 
 See [Naïve’s current plans and usage rates](https://usenaive.ai/pricing).
 
@@ -102,7 +102,7 @@ Cofounder is worth considering if you want its agents to run company work from t
 
 ### How does pricing compare?
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Naïve provides 50 free credits to try its tools. A paid plan is required to launch a company template. Standard is $20/month for 1,000 credits and Pro is $200/month for 10,000 credits. Unused credits don’t expire. Tool use draws from your balance, which you can top up at the same rates.
+Scale is $200/month per company, with monthly agent and hosting usage. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Naïve provides 50 free credits to try its tools. A paid plan is required to launch a company template. Standard is $20/month for 1,000 credits and Pro is $200/month for 10,000 credits. Unused credits don’t expire. Tool use draws from your balance, which you can top up at the same rates.
 
 ### Is Naïve only for developers building agents from scratch?
 

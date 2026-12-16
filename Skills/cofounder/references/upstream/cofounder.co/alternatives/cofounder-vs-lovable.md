@@ -15,7 +15,7 @@ Keep building in Lovable. Give Cofounder a goal, like finding your first paying 
 
 [See pricing](https://cofounder.co/pricing)
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage.
+Scale is $200/month per company, with monthly agent and hosting usage.
 
 USE THEM TOGETHER
 
@@ -36,7 +36,7 @@ Tell Cofounder who you want to reach and what counts as success. It can find pro
 | Company and growth work | Find people who fit your audience, reach them through ads, social posts, or outreach, and follow up on interested replies. Track customer activity, signups, and sales as you go. | Growth tools cover customer research, SEO and AI search visibility, outreach drafts, marketing content, and Google and Meta ads. |
 | Working together | Manage company knowledge, customer records, and business services through Cofounder MCP. | Keep building and improving your app in Lovable, with code and publishing tools in the same workspace. |
 | Company context | Shared company knowledge you can save, update, and use across your business operations. | App instructions, project files, and connected data stay with your Lovable project. |
-| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Lovable is billed separately. | Free plan, Pro from $25/month, and Business from $50/month. Building, hosting, and in-app AI can draw from one workspace credit balance, with separate grants and usage rates. Lovable billing remains separate when you use the two together. |
+| Pricing | Scale is $200/month per company, with monthly agent and hosting usage. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Lovable is billed separately. | Free plan, Pro from $25/month, and Business from $50/month. Building, hosting, and in-app AI can draw from one workspace credit balance, with separate grants and usage rates. Lovable billing remains separate when you use the two together. |
 
 Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [Lovable pricing](https://lovable.dev/pricing) for current plans and usage charges.
 
@@ -110,7 +110,7 @@ Manage email, customer support, prospecting and CRM, Google Ads, social publishi
 
 ### What does Cofounder cost?
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Starter helps you launch an offer and collect leads. Scale includes 10× the monthly agent and hosting usage, managed Google, Meta, and TikTok ads, social account setup and management, and customer support. Ad spend can require extra balance. Lovable is billed separately. Usage, including ongoing infrastructure, draws from your credit balance.
+Scale is $200/month per company, with monthly agent and hosting usage. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Scale includes monthly agent and hosting usage, managed Google, Meta, and TikTok ads, social account setup and management, and customer support. Ad spend can require extra balance. Lovable is billed separately. Usage, including ongoing infrastructure, draws from your credit balance.
 
 ### When might I need to buy more credits?
 
@@ -125,4 +125,4 @@ Give Cofounder a goal for your Lovable app. Start with the audience you want to 
 [Connect an agent](https://docs.cofounder.co/get-started/connect-an-agent)
 
 ## Pricing
-- [Cofounder company plans](https://cofounder.co/pricing): Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
+- [Cofounder pricing](https://cofounder.co/pricing): Scale is $200/month per company, with monthly agent and hosting usage. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.

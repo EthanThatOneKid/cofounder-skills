@@ -15,7 +15,7 @@ Keep building in FlutterFlow. Give Cofounder a goal, like finding your first pay
 
 [See pricing](https://cofounder.co/pricing)
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage.
+Scale is $200/month per company, with monthly agent and hosting usage.
 
 USE THEM TOGETHER
 
@@ -36,7 +36,7 @@ Tell Cofounder who you want to reach and what counts as success. It can find pro
 | Hosting and data | Use Cofounder MCP alongside your existing app and backend. Managed deployments, databases, and domains are also available when you need them. Usage draws from your credits. | Web publishing plus API, Firebase, and Supabase integrations. Features and deployment options vary by plan. |
 | Company and growth work | Find people who fit your audience, reach them through ads, social posts, or outreach, and follow up on interested replies. Track customer activity, signups, and sales as you go. | FlutterFlow concentrates on the application: its screens, logic, data, integrations, testing, and distribution. |
 | Company context | Shared company knowledge you can save, update, and use across your business operations. | App screens, logic, data connections, and exported code form the project you work with. |
-| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan available. One subscription covers FlutterFlow and Studio. Basic is $39/month on monthly billing and includes Studio code download and app-store deployment. Higher plans add collaboration and other features. FlutterFlow is billed separately. |
+| Pricing | Scale is $200/month per company, with monthly agent and hosting usage. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan available. One subscription covers FlutterFlow and Studio. Basic is $39/month on monthly billing and includes Studio code download and app-store deployment. Higher plans add collaboration and other features. FlutterFlow is billed separately. |
 
 Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [FlutterFlow pricing](https://www.flutterflow.io/pricing) for current plans and usage charges.
 
@@ -110,7 +110,7 @@ Manage email, customer support, prospecting and CRM, Google Ads, social publishi
 
 ### What does Cofounder cost?
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Starter helps you launch an offer and collect leads. Scale includes 10× the monthly agent and hosting usage, managed Google, Meta, and TikTok ads, social account setup and management, and customer support. Ad spend can require extra balance.
+Scale is $200/month per company, with monthly agent and hosting usage. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Scale includes monthly agent and hosting usage, managed Google, Meta, and TikTok ads, social account setup and management, and customer support. Ad spend can require extra balance.
 
 ### When might I need to buy more credits?
 

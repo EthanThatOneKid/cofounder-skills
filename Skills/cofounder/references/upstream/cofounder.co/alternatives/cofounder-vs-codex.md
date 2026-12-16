@@ -15,7 +15,7 @@ Cofounder is the only MCP that you'll need to run your business. By connecting C
 
 [See businesses built with Cofounder](https://cofounder.co/live-feed)
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage.
+Scale is $200/month per company, with monthly agent and hosting usage.
 
 ## One connection. Your entire business stack.
 
@@ -59,9 +59,9 @@ One connection gives your agents access to the services they need to put plans i
 
 WHAT COFOUNDER ADDS TO YOUR BILL
 
-## Company plans and usage
+## Company plan and usage
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
+Scale is $200/month per company, with monthly agent and hosting usage. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
 Any charges for your ChatGPT plan or OpenAI API usage remain separate from Cofounder.
 
@@ -89,7 +89,7 @@ Yes. Codex can work with your existing codebase and other connected services. Co
 
 ### How much does Cofounder add to my Codex costs?
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
+Scale is $200/month per company, with monthly agent and hosting usage. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate.
 
 ### When might I need to buy more credits?
 

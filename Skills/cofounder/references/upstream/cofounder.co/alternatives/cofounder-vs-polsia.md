@@ -59,7 +59,7 @@ Yes. Download your code from Polsia, then start a Cofounder company from that co
 
 ### How does Cofounder’s pricing compare with Polsia’s?
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Usage by Cofounder’s own agents is included, so you don’t need a separate AI subscription. Polsia has listed paid company-builder plans starting at $20 per month. Check your account for current prices and credit allowances. Polsia’s standard platform fee is 3% per customer payment, in addition to Stripe’s processing fees. Some checkouts are exempt from Polsia’s fee. See [Cofounder pricing](https://cofounder.co/pricing).
+Scale is $200/month per company, with monthly agent and hosting usage. Usage by Cofounder’s own agents is included, so you don’t need a separate AI subscription. Polsia has listed paid company-builder plans starting at $20 per month. Check your account for current prices and credit allowances. Polsia’s standard platform fee is 3% per customer payment, in addition to Stripe’s processing fees. Some checkouts are exempt from Polsia’s fee. See [Cofounder pricing](https://cofounder.co/pricing).
 
 [Try Cofounder](https://app.cofounder.co/?utm_source=cofounder.co&utm_medium=owned&utm_campaign=alternatives&utm_content=cofounder-vs-polsia__final)
 

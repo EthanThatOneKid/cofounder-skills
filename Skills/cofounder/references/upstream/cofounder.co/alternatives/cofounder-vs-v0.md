@@ -15,7 +15,7 @@ Keep building in v0. Give Cofounder a goal, like finding your first paying custo
 
 [See pricing](https://cofounder.co/pricing)
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage.
+Scale is $200/month per company, with monthly agent and hosting usage.
 
 USE THEM TOGETHER
 
@@ -36,7 +36,7 @@ Tell Cofounder who you want to reach and what counts as success. It can find pro
 | Working together | Manage company knowledge, customer records, and business services through Cofounder MCP while continuing to build your app in v0. | Keep v0’s design, code, GitHub, and Vercel deployment workflow. Supported databases, external APIs, and MCP integrations can extend it. |
 | Company and growth work | Find people who fit your audience, reach them through ads, social posts, or outreach, and follow up on interested replies. Track customer activity, signups, and sales as you go. | v0 focuses on building, refining, and shipping apps; connected services and MCP tools can extend that workflow. |
 | Company context | Shared company knowledge you can save, update, and use across your business operations. | Project code, design, and connected tools supply context for v0’s app-building workflow. |
-| Pricing | Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan, Plus at $30/user/month, and Business at $100/user/month. The $20/month Premium plan is closed to new users. Included credits and usage charges vary by plan. See official pricing for usage and current terms. v0 billing remains separate when you use the two together. |
+| Pricing | Scale is $200/month per company, with monthly agent and hosting usage. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. | Free plan, Plus at $30/user/month, and Business at $100/user/month. The $20/month Premium plan is closed to new users. Included credits and usage charges vary by plan. See official pricing for usage and current terms. v0 billing remains separate when you use the two together. |
 
 Plan your costs with [Cofounder pricing](https://cofounder.co/pricing) and [v0 pricing](https://v0.app/docs/pricing) for current plans and usage charges.
 
@@ -110,7 +110,7 @@ Manage email, customer support, prospecting and CRM, Google Ads, social publishi
 
 ### What does Cofounder cost?
 
-Starter is $20/month and Scale is $200/month, both with monthly agent and hosting usage. Prices are per company. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Starter helps you launch an offer and collect leads. Scale includes 10× the monthly agent and hosting usage, managed Google, Meta, and TikTok ads, social account setup and management, and customer support. Ad spend can require extra balance.
+Scale is $200/month per company, with monthly agent and hosting usage. Monthly plan credit is spent first on eligible usage and expires at renewal. Purchased top-ups carry over. Usage by Cofounder's own agents is included in your plan's monthly usage. If you connect an agent you already use, that provider's subscription and model charges stay separate. Scale includes monthly agent and hosting usage, managed Google, Meta, and TikTok ads, social account setup and management, and customer support. Ad spend can require extra balance.
 
 ### When might I need to buy more credits?
 

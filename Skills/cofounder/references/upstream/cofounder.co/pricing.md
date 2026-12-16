@@ -5,20 +5,7 @@ Fetched from: https://cofounder.co/pricing.html.md
 
 # Pricing
 
-> Cofounder company plans start at $20/month: Starter is $20/month and Scale is $200/month, each with monthly agent and hosting usage. Cofounder’s agents are included; top up as needed.
-
-## Starter
-
-$20/month per company with monthly agent and hosting usage.
-
-Launch and validate your first offer. Build your site, track leads, and test Google Search.
-
-- Build and deploy your website
-- Managed website and product analytics
-- Managed Google Search ads
-- Connect 1 social account
-- 2 email inboxes on your own domain
-- 1 custom domain
+> Cofounder Scale is $200/month per company, with monthly agent and hosting usage. Cofounder’s agents are included. Top up as needed.
 
 ## Scale
 
@@ -26,8 +13,8 @@ $200/month per company with monthly agent and hosting usage.
 
 Cofounder runs customer acquisition, branded content, and support autonomously.
 
-- Everything in Starter, with 10× monthly agent and hosting usage
-- Cofounder sets up and runs Meta and TikTok ads for you
+- Build and deploy your website with managed analytics
+- Cofounder sets up and runs Google Search, Meta, and TikTok ads for you
 - Cofounder-managed TikTok account (where available), plus connect up to 3 social accounts
 - Autonomous customer support inbox and replies
 - 10 email inboxes on your own domain, then $2/month each
@@ -35,9 +22,9 @@ Cofounder runs customer acquisition, branded content, and support autonomously.
 
 ## Frequently asked questions
 
-### What do the plans include?
+### What does Scale include?
 
-Starter is $20 per month per company. Scale is $200 per month per company. Both include monthly agent and hosting usage and managed Google Search ads. Scale adds 10× the usage, higher limits, autonomous customer support, and managed Meta and TikTok ads. Add balance only if you want extra usage or ads.
+Scale is $200 per company per month. It includes monthly agent and hosting usage, autonomous customer support, and managed Google Search, Meta, and TikTok ads. Add balance for extra usage or ad spend.
 
 ### Do unused credits roll over?
 
