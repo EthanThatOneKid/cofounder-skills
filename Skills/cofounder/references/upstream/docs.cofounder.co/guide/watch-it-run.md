@@ -3,8 +3,7 @@
 Source: https://docs.cofounder.co/guide/watch-it-run
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Check what your agent did, what's next on the roadmap, and what it costs, and get help when something breaks.
+**Description:** Review company activity, follow the roadmap, understand charges, and contact support.
 
-Your agent does the work. You check what happened, what's next, and what it
-costs. When something breaks, check your own machine or get help from the
-Cofounder team.
+Use the event log to see what changed, the roadmap to see what's next,
+and Billing to understand what the work cost.

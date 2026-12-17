@@ -4,135 +4,100 @@
     "site_map_url": "https://cofounder.co/llms.txt"
   },
   "output_dir": "Skills/cofounder/references/upstream",
-  "count": 88,
+  "count": 78,
   "failure_count": 0,
   "failures": [],
   "items": [
     {
-      "title": "Introduction",
-      "source_url": "https://docs.cofounder.co/introduction",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/introduction.md",
-      "sha256": "166e684a23164cb131c19d3c8c300314a5ca1a1daa26bcfd0836f9cbefc1a146"
-    },
-    {
-      "title": "Migrating from the Web App",
+      "title": "Find Earlier Work",
       "source_url": "https://docs.cofounder.co/migrating-from-web-app",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/migrating-from-web-app.md",
-      "sha256": "5cddf82eaa96116d816997bbfd0e5c21e9f7bb6786734c72e4789ece8f9a3988"
+      "sha256": "a41e7450d8e2cb86854fb238eab62915659b321c6fdcc79329dc9b04ffaa5c10"
     },
     {
       "title": "Ownership, Access, and Continuity",
       "source_url": "https://docs.cofounder.co/ownership-access-continuity",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/ownership-access-continuity.md",
-      "sha256": "0273902493a359e48de7a50a94737c68b76b701ffb57bc9ef5c119a1c52a8770"
+      "sha256": "26a2de705e10463bde50ad904a18c45b4e0e52f8f54f625e1f5e45e304b0b9a9"
     },
     {
-      "title": "Agent Spend",
+      "title": "Pay a Merchant With Link",
       "source_url": "https://docs.cofounder.co/advanced/agent-spend",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/agent-spend.md",
-      "sha256": "01253a3a4032f02394fdba92b4b45b788308e3dfff507d76f6044913f54f27d0"
+      "sha256": "71f8c501cb6b9e7de969741f93786f57e247a0d284ee63f885da100e4ca69468"
     },
     {
-      "title": "API Keys and Scripting",
+      "title": "Company API Keys",
       "source_url": "https://docs.cofounder.co/advanced/api-keys-and-scripting",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/api-keys-and-scripting.md",
-      "sha256": "dca651b3c6f6249b8c2f41597f7b6cd7f4cb4145444eec38137a94ed36f8f9e3"
-    },
-    {
-      "title": "CLI Basics",
-      "source_url": "https://docs.cofounder.co/advanced/cli-basics",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/advanced/cli-basics.md",
-      "sha256": "e6d3c39e1782ffb9e4cb1296b66789d32bfc2e7501c2d45e2ce54cabb8b8b3ce"
+      "sha256": "64c08ee355f2f4474219d3a4cc850f20cfdb060356075d89c0c78146730d8204"
     },
     {
       "title": "MCP Beyond Tools",
       "source_url": "https://docs.cofounder.co/advanced/mcp-apps-prompts-resources",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/mcp-apps-prompts-resources.md",
-      "sha256": "454c0809003a989857edbf4f40f5850779ec2e0dbbfbfb5c9a1efa8c0bc9c7f7"
+      "sha256": "515abb7d7d5a83078bf91a252ea8eaa0e9483168c9e43fac7218421148f63c05"
     },
     {
       "title": "MCP Configuration",
       "source_url": "https://docs.cofounder.co/advanced/mcp-configuration",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/mcp-configuration.md",
-      "sha256": "04e570eaf6bade10e920767835d949aa1f36d9b08eece26dd2d34f99169d6925"
+      "sha256": "e6d5e7b6dd67cd55432b9772f921aadb112440024ca7c6c35e09e56bcff3d841"
     },
     {
       "title": "Pay Cofounder with MPP",
       "source_url": "https://docs.cofounder.co/advanced/mpp-payments",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/mpp-payments.md",
-      "sha256": "908e834669f89a8ce517fc5ab4e688cb8966d97d4f78085ee170bc47f99d3b8a"
+      "sha256": "43bdbf6316204fb8876a9345d7f7291a01609a55dce7d593bf28f4d97932d37f"
     },
     {
       "title": "Multiple Companies",
       "source_url": "https://docs.cofounder.co/advanced/multiple-companies",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/multiple-companies.md",
-      "sha256": "fd29daf06f8252391348520081596dc156d05c3de9b557a0196b10cbcb8f6337"
+      "sha256": "ced5ca22b305187346d5cbf1cb7b60293f66ef97c3293e935b06171dc1cf182a"
     },
     {
       "title": "Secrets and Environment Files",
       "source_url": "https://docs.cofounder.co/advanced/secrets-and-env-files",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/advanced/secrets-and-env-files.md",
-      "sha256": "e23e40eb5e0ec1ec997e5016dbca7e601d89dfcc0675c81f37206a55661876f1"
-    },
-    {
-      "title": "Import a Repo and Ship a Change",
-      "source_url": "https://docs.cofounder.co/cookbook/import-a-repo-and-ship",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/cookbook/import-a-repo-and-ship.md",
-      "sha256": "58b9d2e148ed98aef08d766f0481efb0e8382313b5462f80f0e16cf2479cb281"
-    },
-    {
-      "title": "Cookbook",
-      "source_url": "https://docs.cofounder.co/cookbook",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/cookbook.md",
-      "sha256": "8e79e8e628c744d8a5af30b43a2e69aefabd2f876beca84b6ee220a315b6cf2c"
-    },
-    {
-      "title": "Run a Company End to End",
-      "source_url": "https://docs.cofounder.co/cookbook/run-a-company-end-to-end",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/cookbook/run-a-company-end-to-end.md",
-      "sha256": "8a74e3e9c5f18fc8a0b44542688cd50d79b6712777d49dbd8a76df4f68b5514b"
+      "sha256": "433248a48d6226c6292e34381e7bd084df14a3083b7404d4a2ba0be660ee61bd"
     },
     {
       "title": "Apps",
       "source_url": "https://docs.cofounder.co/dashboard/apps",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/dashboard/apps.md",
-      "sha256": "e7dd837bde03f9d71d0f99cbed7d313b272b13e0e6fd5f18464e817c77d0dae7"
+      "sha256": "114065017820a10a2a37858354631eac1e1dcf14514d289f5d8ee81ae4232a49"
     },
     {
-      "title": "Steps Your Agent Hands You",
+      "title": "Approvals and Checkout",
       "source_url": "https://docs.cofounder.co/dashboard/handoffs",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/dashboard/handoffs.md",
-      "sha256": "04646b3c0da8e399ecba354c1f4423731ced6bd65aad9ee1841ce217ff23bcb9"
+      "sha256": "05cef6d302a265bd30053bf5b89eec02136011728455fa5e2dd4a96430299e84"
     },
     {
       "title": "Home",
       "source_url": "https://docs.cofounder.co/dashboard/home",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/dashboard/home.md",
-      "sha256": "df688e1ea324b8010e94e8cd2a134f7771ef9cede8e0a059eed7e28cf66008d7"
+      "sha256": "4b0f904dd3a47f4697914d2769c9570b535989253131cc4dc4e25be11bce3f3e"
     },
     {
       "title": "Dashboard Overview",
       "source_url": "https://docs.cofounder.co/dashboard/overview",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/dashboard/overview.md",
-      "sha256": "144c3002771c88c019f8fc2cb057b5987c289b73d57c3abbe86e106ccfb84985"
+      "sha256": "4f6049e9d996cfdb7e201f175e8bca2022894680448c1535fb81e6d425970bde"
     },
     {
       "title": "Settings",
@@ -142,221 +107,186 @@
       "sha256": "f106c5836ec6e3a5fede5b489eed829efe35867ba282e01ed9adf709ce4694ba"
     },
     {
-      "title": "Connect an Agent",
-      "source_url": "https://docs.cofounder.co/get-started/connect-an-agent",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/get-started/connect-an-agent.md",
-      "sha256": "d2d0e51a9247c3940125b327dbf1fd52d1410309b681495bd6ec70a6cacc33b3"
-    },
-    {
-      "title": "How Your Agent Works",
-      "source_url": "https://docs.cofounder.co/get-started/how-your-agent-works",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/get-started/how-your-agent-works.md",
-      "sha256": "d8b5e84b56a96643c019db2c2b580ca424398100a027b50488ee855b59523655"
-    },
-    {
-      "title": "Quickstart",
-      "source_url": "https://docs.cofounder.co/get-started/quickstart",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/get-started/quickstart.md",
-      "sha256": "669d5b8aad7329e75c14a393546a73c9999c0ee47c7c9ab22093bc2a308e1138"
-    },
-    {
       "title": "Ads",
       "source_url": "https://docs.cofounder.co/guide/ads",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/ads.md",
-      "sha256": "14600894a8915d7e7ff554962bac6c86825aec1afe8baa220e25569e82624821"
+      "sha256": "42e9c8b7988e237747397f396a6f6c84a274f6e55b4ae67d46567e95681031c5"
     },
     {
       "title": "Analytics Dashboard",
       "source_url": "https://docs.cofounder.co/guide/analytics-dashboard",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/analytics-dashboard.md",
-      "sha256": "f9d7328d53403d8ae20f17bef68ade2a71c6586614a20dc8959ed99b27f9bbb1"
+      "sha256": "328d81eb78a77649407c89fc94ccea007ec0ca12743b4f442aac6d2629df9aff"
     },
     {
       "title": "Cards",
       "source_url": "https://docs.cofounder.co/guide/cards",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/cards.md",
-      "sha256": "703c6996b1e02f6fc65c80ee74a3f23e2c24cc684d0897c203f698a927e4bdc0"
+      "sha256": "086e4d3eb4e255ad785ad62c17b2ef14fcc9aa1b06369caced05bda3de50aa8b"
     },
     {
       "title": "Communicate and Sell",
       "source_url": "https://docs.cofounder.co/guide/communicate-and-sell",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/communicate-and-sell.md",
-      "sha256": "6512f875b35986ef6f5258456adaad38da88e0c30779e568f5b9238008904cb5"
+      "sha256": "573d54eabbe84224b53712e9463340bfc454d84b01c3f33de12cbfff6a03767a"
     },
     {
       "title": "Company Knowledge",
       "source_url": "https://docs.cofounder.co/guide/company-knowledge",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/company-knowledge.md",
-      "sha256": "f82286ea0698b501f8983e9438445c1708a73194e43c0bfa66ba0c13573d7749"
-    },
-    {
-      "title": "Create a Company",
-      "source_url": "https://docs.cofounder.co/guide/create-a-company",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/guide/create-a-company.md",
-      "sha256": "0a0aef2411b1f4b011841a0becdebdc3d6e023f9cd02ccbfebcb9a7a3243789b"
+      "sha256": "051698c23e7fd8188e27d74bee3c1ec7501bfc3139367b3fb8b7eb204531e5b6"
     },
     {
       "title": "Import Contacts and History",
       "source_url": "https://docs.cofounder.co/guide/crm-import",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/crm-import.md",
-      "sha256": "5ddc6de8d9d5a6b69b9dad262e57446b20d317edc7dda37e335dc39cd93adcda"
+      "sha256": "e8a51f9b1ec0907d7d52bce58882b96df04b0e4c2665bd6d0f29b2be135f06f5"
     },
     {
       "title": "CRM",
       "source_url": "https://docs.cofounder.co/guide/crm",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/crm.md",
-      "sha256": "82b9ca703863a7245687bec29a50ed18b579f46bd58644d6e467a49266247c9e"
+      "sha256": "a20f85198edbd85d479c88dc9a3e77aca8ac01c578ad9b5eb6fa152617e38e87"
     },
     {
       "title": "Database",
       "source_url": "https://docs.cofounder.co/guide/database",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/database.md",
-      "sha256": "6fab3e49595db39f035e0873799825ecc677309d01114c477d73cf36a75b2fc4"
+      "sha256": "34a5bd3b945067792534257782d644695ef5756214ec802621261afdab52844e"
     },
     {
       "title": "Deploy and Operate",
       "source_url": "https://docs.cofounder.co/guide/deploy-and-operate",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/deploy-and-operate.md",
-      "sha256": "5ed93bbb8c9ab9989dc30520753d85e28543132d9f925fe22eff30e892e5f760"
+      "sha256": "9decc934fc51d55a997f674159708c42f20003f874bc0ab4ab68bfba9fb14033"
     },
     {
       "title": "Design",
       "source_url": "https://docs.cofounder.co/guide/design",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/design.md",
-      "sha256": "64e6ffdc6a1a5879df2e054f66777dfb4ed36e068e1c3e1595a4a147410fbfe0"
+      "sha256": "60b929df03eeb88bfdd9aa4b44e66a3220d1b089ca1497b42ad3cf44832b79bb"
     },
     {
       "title": "Domains",
       "source_url": "https://docs.cofounder.co/guide/domains",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/domains.md",
-      "sha256": "cdf601428e2f12bb075321cff9d798ad00ffe1cfd7d189d42fe864c742a2a684"
+      "sha256": "fc0a7147794318dac19d60046c79b7fff5463e46917d610d26784af54f758533"
     },
     {
       "title": "Email Deliverability",
       "source_url": "https://docs.cofounder.co/guide/email-deliverability",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/email-deliverability.md",
-      "sha256": "405e957a74a0b2f1c840dc14472a06879f96ec54f758ba9ef17112446e9f38fb"
+      "sha256": "52e5c5c65ff9387c63785d90ea3d37fa556a0b052b71b294502f66e70467f6c8"
     },
     {
       "title": "Email",
       "source_url": "https://docs.cofounder.co/guide/email",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/email.md",
-      "sha256": "f2835a8969ba67bdf67043fa2dda42aa9274408980b0be9c98893cc6f47c5de3"
-    },
-    {
-      "title": "Incorporate",
-      "source_url": "https://docs.cofounder.co/guide/incorporate",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/guide/incorporate.md",
-      "sha256": "f66e220f8dfa983cf85c021d6f7c88906c3bb685f93bc5a6fd1fdb52a3fcf302"
+      "sha256": "4b92a4683c079adfe3f635f0c158bdc45cf9ba17490954cc81651f652e6716b7"
     },
     {
       "title": "Managed Setup",
       "source_url": "https://docs.cofounder.co/guide/managed-setup",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/managed-setup.md",
-      "sha256": "3109eb1c8ee92295e3e895d8b35b8a7241532c60fdd36832f8a261684f3f7dd8"
+      "sha256": "f3f8e971ef6a99b8ba03f22dbd1906f7c3c695308c03439f60c5c974f6df507a"
     },
     {
       "title": "Media",
       "source_url": "https://docs.cofounder.co/guide/media",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/media.md",
-      "sha256": "b093097938a7dfffd451577ccfe805b08ce47a076e4b9fbfedc2dbda75e08fdb"
+      "sha256": "6f0ce2dfe508723a1df182940f46abe8c4834d33a4d00e11aaa9933952b70977"
     },
     {
       "title": "Meetings",
       "source_url": "https://docs.cofounder.co/guide/meetings",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/meetings.md",
-      "sha256": "6fd5631c5d540843001b530a8156f377ae0eb25305e013941f44cb3c1b5e2ee1"
+      "sha256": "83219e1026ae7ca80751ca97b858cfd77a5ac94db1e4a5f9c1f45fb617848cb7"
     },
     {
       "title": "Payments",
       "source_url": "https://docs.cofounder.co/guide/payments",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/payments.md",
-      "sha256": "932762c614b8686583b1a2281db7feb3dfd82ced5e547d4ca8ecd612a076883e"
+      "sha256": "0e83261c6613b797260b73b4fa84047be6bc786dd82848abbce8a49e1fbceb34"
     },
     {
       "title": "Printful Fulfillment",
       "source_url": "https://docs.cofounder.co/guide/printful",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/printful.md",
-      "sha256": "d1daff989d86b14a38b372eeb60fde4ccad85dd9b4d0fc570d3f04843b1f62c4"
+      "sha256": "48c96262cfd1277cee58dc2d8f6824740f4519b6997eb8127b336c19e86fa3e4"
     },
     {
       "title": "Research",
       "source_url": "https://docs.cofounder.co/guide/research",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/research.md",
-      "sha256": "0e241c425fba03775278f30c6b623fdb08d6a6493e49343c653470d30fe402e6"
+      "sha256": "b4f4c19fe5c387b0a2d4998624291b1c51e8a8c6a1850db7ccc51ee4b3597bbf"
     },
     {
       "title": "SEO",
       "source_url": "https://docs.cofounder.co/guide/seo",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/seo.md",
-      "sha256": "5f47ba75f2d85020853a4351eb4031972feed5e5fe9a729efa438eb0a59c3a38"
+      "sha256": "0ac38270f0f3f763f49733a62275a0d78f76e9bf6929f30201aa63c039ea9ce9"
     },
     {
       "title": "Social Videos and Carousels",
       "source_url": "https://docs.cofounder.co/guide/slideshows",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/slideshows.md",
-      "sha256": "5c2e9ce4c8121122fe9c803cd670e3d4534d36da03284968d1e11f7b4f3212c8"
+      "sha256": "2bb4ecac56cb6d9bd28519c6d21c121de04ea461a3543998c33b73bc405f9f00"
     },
     {
       "title": "Tasks",
       "source_url": "https://docs.cofounder.co/guide/tasks",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/tasks.md",
-      "sha256": "cf175ada17db05ef75f2d9dcc1c51829a6b7cccf4ce78b84b8105b1a733a1e1f"
+      "sha256": "932c30d7acb6d9d383097ab1d3da162168bd4f67e8fb384786f97dc1b70317e4"
     },
     {
       "title": "Verifiers",
       "source_url": "https://docs.cofounder.co/guide/verifiers",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/verifiers.md",
-      "sha256": "0fbb285d4ce1fed86282bed3e761ff7b9465fcfe47523f84d135c5e9f1a87c3e"
+      "sha256": "1e7411bc26ae447611167d916c5c8b60b2c86fd487c7d910099cdbbf8c0353d4"
     },
     {
       "title": "Watch It Run",
       "source_url": "https://docs.cofounder.co/guide/watch-it-run",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/watch-it-run.md",
-      "sha256": "d98d5f9e390015d97f77e99ccc88815e1a6d3e221d9ab793c49c836b44f60eb1"
+      "sha256": "e0964036781dc10df442f990c987e77e4e2d5ffe522d85c102fae07e8a08cebf"
     },
     {
-      "title": "Command Index",
-      "source_url": "https://docs.cofounder.co/reference/command-index",
-      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
-      "path": "docs.cofounder.co/reference/command-index.md",
-      "sha256": "106b5f063ab5257ede2e8dadb39f61af2b4d6542dc01b1cb1d5a4c588d5717ee"
-    },
-    {
-      "title": "Reference",
+      "title": "MCP Reference",
       "source_url": "https://docs.cofounder.co/reference",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/reference.md",
-      "sha256": "573cdf46bbd858dd9ca6de1c938a3f8a6b434c1e5b4b168ba77595aaf110f575"
+      "sha256": "8625628e01e9dcce87aa8c18c8a4f8b7946fac65e04b5479980f93f6326d4d46"
+    },
+    {
+      "title": "MCP Tool Index",
+      "source_url": "https://docs.cofounder.co/reference/tool-index",
+      "fetched_from": "https://docs.cofounder.co/llms-full.txt",
+      "path": "docs.cofounder.co/reference/tool-index.md",
+      "sha256": "875b7faf4b559f8bbd4f90c23de91ab4be78ae9b5ff49051ea2e685aa74bd2b0"
     },
     {
       "title": "Cofounder builds entire companies with AI",

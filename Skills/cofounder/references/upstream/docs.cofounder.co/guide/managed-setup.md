@@ -3,9 +3,7 @@
 Source: https://docs.cofounder.co/guide/managed-setup
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** One setup run gives your company a code repository, a hosted app, a database with sign-in, analytics, a company inbox, and a roadmap.
+**Description:** Check the resources behind your app, set up a missing service, or retry a failed step.
 
-Setup gives your company the accounts and projects a working app needs, in
-one run. It creates real accounts and projects (GitHub, Vercel, and the
-rest) at no cost to you, so during onboarding your agent starts it as soon as
-your company is created and named.
+Call `company_get` to see what's ready and what needs attention. If one
+service is missing, you can set it up without rerunning the whole setup.

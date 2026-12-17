@@ -5,4 +5,5 @@ Fetched from: https://docs.cofounder.co/llms-full.txt
 
 **Description:** Preview a product, link artwork to your store, and send paid orders to Printful for printing and shipping.
 
-Your agent can sell printed products through your online store and send paid orders to Printful for fulfillment.
+Sell printed products in your online store and send paid orders to
+Printful for fulfillment.

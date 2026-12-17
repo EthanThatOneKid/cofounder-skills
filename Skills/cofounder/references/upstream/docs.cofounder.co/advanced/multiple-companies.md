@@ -3,8 +3,7 @@
 Source: https://docs.cofounder.co/advanced/multiple-companies
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Run several companies from one account: set the active company, aim one command at another, and keep each key on its own company.
+**Description:** Choose the right company for each MCP call and check which account has access.
 
-One Cofounder account can run many companies. Knowledge, connections,
-resources, events, and billing each belong to one company, so every command
-has to target the right one.
+Each company has its own files, connections, billing, and events. A single
+OAuth connection can work across all the companies you belong to.

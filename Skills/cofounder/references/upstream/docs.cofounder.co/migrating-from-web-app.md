@@ -1,12 +1,10 @@
-# Migrating from the Web App
+# Find Earlier Work
 
 Source: https://docs.cofounder.co/migrating-from-web-app
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Used Cofounder 2 or Cofounder Canvas? Your account and companies carry over, and your own agent now runs them through MCP or the CLI.
+**Description:** Use the same account to find files, settings, and saved conversations from an existing workspace.
 
-If you used Cofounder 2 or Cofounder Canvas, you keep the same account and
-companies. Your companies, files, connections, and billing carry over
-unchanged. What changes is who does the work: your own agent, through MCP or
-the `cofounder` CLI. To check on things yourself, use the
-[dashboard](/dashboard/overview) at app.cofounder.co/os.
+Choose the company with `company_memberships_list`, then use its `org_id`
+as `company_id`. To confirm you're in the right workspace, compare the
+company name and resources from `company_get` with the [dashboard](/dashboard/overview).

@@ -3,9 +3,9 @@
 Source: https://docs.cofounder.co/advanced/secrets-and-env-files
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Store the secrets your deployed app and database functions read, keep local secrets in env files, and set the variables the CLI reads.
+**Description:** Set credentials for a deployed app, a sandbox, or a database function and check which destinations received them.
 
-Your deployed app needs API keys and other secret values. Cofounder stores
-them and delivers them to your app. Secrets your own machine needs (to run
-the app locally, or to reach Cofounder) stay in local env files and
-environment variables.
+Enter a secret on the company's **Settings → Secrets** page to keep the
+value out of chat. Use `secrets_projects_list` to check which projects are
+connected and `secrets_list` to confirm key names and destinations.
+Neither tool returns the values.

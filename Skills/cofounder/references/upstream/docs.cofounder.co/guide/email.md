@@ -5,14 +5,13 @@ Fetched from: https://docs.cofounder.co/llms-full.txt
 
 **Description:** Give the company inboxes, read and send mail, save drafts, email your CRM contacts, use your own mail domain, and send email from your app.
 
-The company gets its own inboxes, and your agent reads threads, replies, and
-sends from them. Once the company has its own domain, your agent can also
-email your CRM contacts in bulk and send email from your app.
+Read and reply to email from company inboxes. Set up a sending domain for
+CRM campaigns or use the app email tools for transactional messages.
 
 Any company member can read mail and drafts and upload attachments. In the
 company's support inbox, every member can also send, reply, draft, and
-label. When it isn't the default inbox, pass `--resource` with the
-`inbox_resource_id` from `support settings get`. In other inboxes, sending,
+label. When it isn't the default inbox, pass `resource` with the
+`inbox_resource_id` from `support_settings_get`. In other inboxes, sending,
 replying, drafting, and labeling need an admin.
 
 Business-policy checks are rolling out and are not enabled for every company yet.

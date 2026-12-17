@@ -3,11 +3,11 @@
 Source: https://docs.cofounder.co/guide/analytics-dashboard
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Keep the numbers you watch on the Analytics page's Custom tab in a dashboard you and your agent can update.
+**Description:** Build a dashboard in Analytics, validate its charts, and keep them current.
 
-The Analytics page's Custom tab draws your company's dashboard from
-`marketing/reports/dashboard.json` in the Library. Your agent can build and
-change the dashboard, and you can add charts from Markdown reports with
-**Pin to dashboard**.
+Open **Analytics → Reports**. If a saved report opens, select its title
+and choose Dashboard. The dashboard reads its layout from
+`marketing/reports/dashboard.json` in the Library.
 
-Saving the dashboard needs a company admin. Any member can read it.
+Any company member can read the dashboard. Only a company admin can check
+or save a layout through MCP.

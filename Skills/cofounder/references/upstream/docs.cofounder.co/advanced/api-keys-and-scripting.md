@@ -1,10 +1,9 @@
-# API Keys and Scripting
+# Company API Keys
 
 Source: https://docs.cofounder.co/advanced/api-keys-and-scripting
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Give agents, CI jobs, and scripts their own company API key so they run without a browser login, and parse the CLI's JSON output.
+**Description:** Give an unattended job access to one company, limit what an app can do, and revoke old keys.
 
-A company API key lets agents, CI jobs, and scripts act for one company
-without anyone signing in. Put it in `COFOUNDER_API_TOKEN` and the CLI and
-API use it.
+Use a separate named key for each job so you can revoke its access without
+interrupting other work. A key inherits its creator's current company role.

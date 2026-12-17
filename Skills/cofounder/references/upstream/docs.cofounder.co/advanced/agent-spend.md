@@ -1,20 +1,10 @@
-# Agent Spend
+# Pay a Merchant With Link
 
 Source: https://docs.cofounder.co/advanced/agent-spend
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Let your agent pay other merchants one purchase at a time, with you approving each purchase in Link.
+**Description:** Request a payment credential for a specific merchant and approve the purchase in Link.
 
-When your agent needs to pay someone else (a service, a merchant, an API),
-it asks you to approve that one purchase in Link. Once you approve, the
-agent gets a one-time card or payment token for exactly that purchase:
-
-request → you approve in Link → one-time card or token → agent pays
-
-You connect your Link account on the first request and approve every
-purchase yourself. Money moves only when the agent pays with the approved
-card or token.
-
-Company billing pays for Cofounder itself. To buy Cofounder credits, see
-[Pay Cofounder with MPP](/advanced/mpp-payments), which also covers using
-the credits for a company research report.
+Approve the amount and merchant in Link to authorize a payment credential.
+The merchant charges you when the credential is used.
+To buy company credits instead, see [Pay Cofounder with MPP](/advanced/mpp-payments).

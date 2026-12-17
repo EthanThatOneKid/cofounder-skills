@@ -3,7 +3,6 @@
 Source: https://docs.cofounder.co/guide/tasks
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Keep track of work, see what needs you, and review replies with your agent.
+**Description:** Assign work, check what needs your attention, and review customer replies.
 
-Tasks keep your company's work and next steps in one place. Ask your agent to
-create and update them as you work.
+Use tasks to track who owns the next step and when to follow up.

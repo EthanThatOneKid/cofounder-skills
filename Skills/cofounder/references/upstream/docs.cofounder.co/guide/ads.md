@@ -5,24 +5,16 @@ Fetched from: https://docs.cofounder.co/llms-full.txt
 
 **Description:** Run paid ads on the ad accounts your company already has. Research what works, create campaigns, cap spending, and track results.
 
-Run paid ads on the ad accounts your company already has, on Google, Meta,
-LinkedIn, TikTok, and other platforms. Your agent researches what works,
-sets up campaigns, keeps spending under a daily limit you control, and
-reports how they perform.
+Run campaigns on Google, Meta, LinkedIn, TikTok, and other platforms.
+Compare ads, choose an account, set a spending limit, and check delivery
+and results.
 
-Any member can see accounts, campaigns, and results. Connecting existing ad
-accounts requires a company admin, as do spending actions through the direct
-API or dashboard.
+Any member can see accounts, campaigns, and results. A company admin
+connects ad accounts and authorizes spending.
 
-Cofounder records campaign pauses, resumes, budget changes, creates, ad copy
-edits, and keyword changes in a change ledger. List recent changes and revert
-one if it should not have happened. The list shows Cofounder writes only, not
-edits made in Ads Manager:
-
-```sh
-cofounder ads changes list
-cofounder ads changes rollback --change-id <change_id> --reason "Budget was raised by mistake"
-```
-
-Rolling back is admin only. It re-runs the stored reversal through the normal
-write path, so spend limits still apply.
+Use `ads_changes_list` to see pauses, resumes, budget changes, creates,
+ad copy edits, and keyword changes made through Cofounder. Edits in Ads
+Manager are outside this history. An admin can reverse an eligible change
+with `ads_changes_rollback` by supplying its `change_id` and a `reason`.
+Spend limits still apply. Creates and previously reversed changes can't be
+rolled back.

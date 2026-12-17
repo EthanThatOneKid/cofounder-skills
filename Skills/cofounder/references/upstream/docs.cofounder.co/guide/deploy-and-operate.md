@@ -3,7 +3,9 @@
 Source: https://docs.cofounder.co/guide/deploy-and-operate
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Change your product's code, bring your own repository, deploy, and run its database and secrets.
+**Description:** Work on a managed repository, publish an app, and check which revision is live.
 
-Once your company has a repository and hosting, your agent changes your
-product's code, ships it live, and runs its database, functions, and secrets.
+Read `code_repository_get` before making changes. It shows the production
+branch, latest recorded deployment, and open pull requests. For companies
+with a separate marketing site, pass `purpose: "marketing"` for that site
+throughout. The default is the product.

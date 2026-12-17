@@ -3,14 +3,15 @@
 Source: https://docs.cofounder.co/dashboard/overview
 Fetched from: https://docs.cofounder.co/llms-full.txt
 
-**Description:** Answer what your agent needs from you, read the company's mail, contacts, files, and money, and change settings in the CofounderOS dashboard.
+**Description:** Review company activity, manage mail, contacts, files, and spending, and update settings in the Cofounder dashboard.
 
-Answer what needs you, read the company's mail, contacts, files, and money,
-and change settings in the dashboard at
-[app.cofounder.co/os](https://app.cofounder.co/os).
+Open [the dashboard](https://app.cofounder.co/os) to check recent activity,
+respond to requests, or change your company settings.
 
-Your agent runs the company through MCP or the CLI, and it can do or show
-you most of this in chat. A few things need you on the dashboard: adding
-payment methods, raising or removing a spending limit or the ad spend
-ceiling (the payer only), and entering sign-in credentials. Deleting a
-company isn't on MCP either; use the dashboard.
+Use `company_dashboard_open` to request a settings page and get its URL.
+Open the link if the dashboard isn't already showing the company.
+
+Use the dashboard to add payment methods, raise or remove spending limits,
+and schedule company deletion. Raising the ad spending limit requires the
+payer's approval. For company views inside a supported MCP host, see
+[MCP Beyond Tools](/advanced/mcp-apps-prompts-resources#open-company-app-views).
