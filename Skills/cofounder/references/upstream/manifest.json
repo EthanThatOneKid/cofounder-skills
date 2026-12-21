@@ -167,7 +167,7 @@
       "source_url": "https://docs.cofounder.co/guide/deploy-and-operate",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/deploy-and-operate.md",
-      "sha256": "9decc934fc51d55a997f674159708c42f20003f874bc0ab4ab68bfba9fb14033"
+      "sha256": "792b5bb0a08f0c932eaa3968ec8b2489c8207f94df5ab3320e4e6799ce3ba244"
     },
     {
       "title": "Design",
@@ -195,7 +195,7 @@
       "source_url": "https://docs.cofounder.co/guide/email",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/email.md",
-      "sha256": "4b92a4683c079adfe3f635f0c158bdc45cf9ba17490954cc81651f652e6716b7"
+      "sha256": "a7bf0700afe9a3945f90162df483418059e3d8f2020246af7a275a85b7ed19f6"
     },
     {
       "title": "Managed Setup",
@@ -272,7 +272,7 @@
       "source_url": "https://docs.cofounder.co/guide/watch-it-run",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/watch-it-run.md",
-      "sha256": "e0964036781dc10df442f990c987e77e4e2d5ffe522d85c102fae07e8a08cebf"
+      "sha256": "653c31e39961c4a581840010700f7572e47b7cf32e226cee4ff5432304304c10"
     },
     {
       "title": "MCP Reference",

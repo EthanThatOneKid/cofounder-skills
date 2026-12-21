@@ -20,5 +20,4 @@ unsupported intended use blocks new email sends, including campaign tests.
 Ordinary communication from verification-sensitive businesses remains allowed;
 ad verification requirements do not apply to routine email. Missing business
 information alone does not block email. A business restriction explains how
-to correct inaccurate information or contact Support. Existing receipts remain
-available.
+to correct inaccurate information. Existing receipts remain available.
