@@ -209,7 +209,7 @@
       "source_url": "https://docs.cofounder.co/guide/media",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/media.md",
-      "sha256": "6f0ce2dfe508723a1df182940f46abe8c4834d33a4d00e11aaa9933952b70977"
+      "sha256": "8d874fda3a2015a12e9585ea497811fa8d83300da0f59692795a1f495d1f57c0"
     },
     {
       "title": "Meetings",
@@ -251,7 +251,7 @@
       "source_url": "https://docs.cofounder.co/guide/slideshows",
       "fetched_from": "https://docs.cofounder.co/llms-full.txt",
       "path": "docs.cofounder.co/guide/slideshows.md",
-      "sha256": "2bb4ecac56cb6d9bd28519c6d21c121de04ea461a3543998c33b73bc405f9f00"
+      "sha256": "5b35858dbd3d0997ec53bddd4f0e0f72a47d0c55d42845f96fcde390d465ee35"
     },
     {
       "title": "Tasks",

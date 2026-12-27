@@ -10,5 +10,5 @@ Carousel tools aren't available to every company yet. Check your
 If a format is missing, use existing files from the Library.
 
 Admins can use `social_posts_produce` to make media for a new draft,
-queued post, or scheduled post. Scale also supports [narrated posts and
+queued post, or scheduled post. Starter and Scale also support [narrated posts and
 standalone Meta ad videos](/guide/communicate-and-sell#social-posts).
